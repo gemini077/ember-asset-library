@@ -442,7 +442,7 @@
   {
     "id": "MAP-C11",
     "label": "C11",
-    "status": "待制作",
+    "status": "已通过",
     "name": "下半云河·鲸池外侧真人河口机位",
     "production_order": 12,
     "dependency": "C3通过后，确认下半云河与鲸池外侧入口的衔接。",
@@ -464,12 +464,26 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C11",
     "blocked": false,
-    "review_note": "C3正式平视母资产已通过，C11只变换到云河河床纵向机位，核验实际河口接续；近侧缓坡、远侧石阶不可互换或重建。"
+    "review_note": "C11通过：河床纵向低位新机位，云河连续承重地面、两岸、流云及近侧宽缓坡河口清楚；古树、残墙、岩质地面、鲸头及光向与C3视觉连续。远侧石阶不在视锥内，不要求强行入镜。完整双入口与环带由C4/B4核验，实际尺寸非工程测绘。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
+    "path": "assets/scenes/yunyuan-C11-lower-river-whale-entrance.png",
+    "url": "https://drive.google.com/file/d/1BxgPfpRDkTs6AuVlQHXQd1Ad_GWjugqb/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C11-lower-river-whale-entrance.png",
+      "url": "https://drive.google.com/file/d/1BxgPfpRDkTs6AuVlQHXQd1Ad_GWjugqb/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "21458da07a5032bded96cf53b9cda5b3f31b4e52ce6698e25e702f6ce448a236"
+    }
   },
   {
     "id": "MAP-C4",
     "label": "C4",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "云鲸池·真人高机位俯拍同一场地",
     "production_order": 13,
     "dependency": "C3/C11均通过且双入口已确认后，抬高到真人吊臂机位。",
@@ -494,7 +508,8 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C4",
-    "blocked": true
+    "blocked": false,
+    "review_note": "C3/C11已通过；同一场地升高至摇臂机位，核对近侧缓坡、远侧石阶、完整鲸体、连续河道和外围环带，不新建场景。"
   },
   {
     "id": "MAP-B4",
