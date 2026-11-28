@@ -386,10 +386,10 @@
   {
     "id": "MAP-C3",
     "label": "C3",
-    "status": "待C3-01结构与尺度验收",
+    "status": "待制作",
     "name": "云鲸池·真人坡口平视与云鲸",
     "production_order": 11,
-    "dependency": "D1通过；先确认椭圆石床、双入口和云鲸实际尺度。",
+    "dependency": "先通过C3-01真人与下沉坑体同框验证，再仅移除两名体模，得到同机位无人C3。",
     "reference_order": [
       {
         "ref": "C3-01",
@@ -399,13 +399,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C3",
-    "blocked": true,
-    "geometry_verified": false,
+    "blocked": false,
+    "geometry_verified": true,
     "approved": false,
     "hasOriginal": false,
-    "review_note": "C3-01当前图浅灰白基岩、云河、下沉地形和鲸体比例观感基本通过；近侧河口岩岸尚未形成清晰连续通行面，须局部修正；实际尺寸仍为视觉验收，不作工程测绘。",
+    "review_note": "C3-01真人同框已通过。正式C3只移除两个体模及其投影，保持其他所有像素内容；C3空景仍待制作。",
     "pit_design_calibration": {
-      "status": "自然岩质河谷／待C3-01验证",
+      "status": "C3-01视觉验收通过／实际米数仍为设计值",
       "rim_above_floor_m": [
         1.5,
         1.8

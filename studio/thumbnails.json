@@ -278,5 +278,9 @@
   "assets/scenes/yunyuan-C3-whale-pool-geometry-candidate.png": {
     "filename": "f69494e22539843f5cf7ca6a3cd6c959eb9d1658.webp",
     "source_sha": "f69494e22539843f5cf7ca6a3cd6c959eb9d1658"
+  },
+  "assets/scenes/yunyuan-C3-01-whale-pool-human-scale.png": {
+    "filename": "a48ce238209837c56c5772a2a0bce0f2a76418c8.webp",
+    "source_sha": "a48ce238209837c56c5772a2a0bce0f2a76418c8"
   }
 }
