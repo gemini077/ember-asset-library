@@ -386,7 +386,7 @@
   {
     "id": "MAP-C3",
     "label": "C3",
-    "status": "待制作",
+    "status": "已通过",
     "name": "云鲸池·真人坡口平视与云鲸",
     "production_order": 11,
     "dependency": "先通过C3-01真人与下沉坑体同框验证，再仅移除两名体模，得到同机位无人C3。",
@@ -401,9 +401,9 @@
     "workbench_path": "studio/concept/#assets/yunyuan/C3",
     "blocked": false,
     "geometry_verified": true,
-    "approved": false,
-    "hasOriginal": false,
-    "review_note": "C3-01真人同框已通过。正式C3只移除两个体模及其投影，保持其他所有像素内容；C3空景仍待制作。",
+    "approved": true,
+    "hasOriginal": true,
+    "review_note": "C3-01同机位无人空景验收通过：两名体模及其各自投影已移除；完整鲸体、近侧连续宽缓坡河口、远侧石阶、两岸、天然浅灰白基岩、云流、古木、残墙及草阵保持视觉连续。锁定为云鲸池平视母资产。实际米数仍为视觉设计值，完整环带与外围拓扑由C11/C4/B4进一步核验。原1672×941非生成式适配2560×1440。",
     "pit_design_calibration": {
       "status": "C3-01视觉验收通过／实际米数仍为设计值",
       "rim_above_floor_m": [
@@ -425,19 +425,31 @@
         5,
         7
       ]
+    },
+    "path": "assets/scenes/yunyuan-C3-whale-pool.png",
+    "url": "https://drive.google.com/file/d/1KMTX_xff786CxDeCbIXYE42ttaKtQ3kk/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C3-whale-pool.png",
+      "url": "https://drive.google.com/file/d/1KMTX_xff786CxDeCbIXYE42ttaKtQ3kk/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "02dfbaf05e1d6b227b7a632fd2fd9c1c10757f0e525714e4dc8c4a098c0fab19"
     }
   },
   {
     "id": "MAP-C11",
     "label": "C11",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "下半云河·鲸池外侧真人河口机位",
     "production_order": 12,
     "dependency": "C3通过后，确认下半云河与鲸池外侧入口的衔接。",
     "reference_order": [
       {
         "ref": "新C3",
-        "usage": "必须：同一椭圆池沿、柱脚与台阶。"
+        "usage": "必须：C3正式图锁定同一近侧宽缓坡河口、远侧石阶、岩岸、天然基岩、古木、残墙、草阵、鲸体位置及光照。"
       },
       {
         "ref": "R01",
@@ -451,7 +463,8 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C11",
-    "blocked": true
+    "blocked": false,
+    "review_note": "C3正式平视母资产已通过，C11只变换到云河河床纵向机位，核验实际河口接续；近侧缓坡、远侧石阶不可互换或重建。"
   },
   {
     "id": "MAP-C4",
