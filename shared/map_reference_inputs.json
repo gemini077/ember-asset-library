@@ -483,7 +483,7 @@
   {
     "id": "MAP-C4",
     "label": "C4",
-    "status": "待制作",
+    "status": "已通过",
     "name": "云鲸池·真人高机位俯拍同一场地",
     "production_order": 13,
     "dependency": "C3/C11通过后，从同侧高空陡角度航拍同一场地。",
@@ -500,45 +500,51 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C4",
     "blocked": false,
-    "review_note": "本轮候选仅略抬高机位，天空、远山及鲸侧面仍占画面，未达到拓扑核验目的。C4改为约35米、65–70度陡角航拍，禁止天际线，完整显示池缘、双入口和河道。保留已通过场地，不归档失败候选。"
+    "review_note": "C4视觉验收通过：天空、地平线出画，鲸背、近侧宽缓坡、远侧原石阶、岩岸、河道与外围走位面清晰，同C3/C11地标与资源视觉连续。树冠遮蔽部分外缘属自然遮挡，B4继续核验外部河段和野区连接。实际俯拍度数及米数无法从单图精测，不作为工程测绘。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
+    "path": "assets/scenes/yunyuan-C4-whale-pool-high-angle.png",
+    "url": "https://drive.google.com/file/d/1lTApJSX6V6oZayYKumU5mVThEJpeQ4hP/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C4-whale-pool-high-angle.png",
+      "url": "https://drive.google.com/file/d/1lTApJSX6V6oZayYKumU5mVThEJpeQ4hP/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "93febb1f5880f4907d4b56f890e6c421469c15fd0c7dba117bd721c86f45c31c"
+    }
   },
   {
     "id": "MAP-B4",
     "label": "B4",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "下半云鲸池·有云鲸资源状态",
     "production_order": 14,
-    "dependency": "C3/C11/C4及D1通过，先锁真实石床、双入口与云鲸。",
+    "dependency": "C3/C11/C4及D1通过；锁同一鲸池，扩大至相邻河段及野区接口。",
     "reference_order": [
       {
+        "ref": "新C4",
+        "usage": "首要空间参考：锁完整鲸池、近侧缓坡、远侧石阶、鲸体、岩岸和地标；不继承紧凑取景。"
+      },
+      {
         "ref": "新C3",
-        "usage": "必须：地面、鲸体及池沿。"
+        "usage": "锁定鲸体、天然基岩与光照，不继承低机位构图。"
       },
       {
         "ref": "新C11",
-        "usage": "必须：河床外侧入口。"
-      },
-      {
-        "ref": "新C4",
-        "usage": "必须：同池较高机位。"
+        "usage": "锁云河及近侧河口实际连续关系。"
       },
       {
         "ref": "R01",
-        "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
-      },
-      {
-        "ref": "新D1",
-        "usage": "必须：已验收的同一中立资源实体形态。"
-      },
-      {
-        "ref": "G01-02 共用材质与动作尺度",
-        "usage": "G01-02正式样段，只锁白石、旧铜、古木、高草/低草、墙坡与真人尺度及光照质感；不继承布局、机位或体模。",
-        "evidence_task": "G01-02"
+        "usage": "仅锁下半云河与相邻野区非镜像拓扑，不继承草图画风或比例。"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B4",
-    "blocked": true
+    "blocked": false,
+    "review_note": "C4通过；B4采用55°区域级航拍母图，扩大范围至完整鲸池、前后相邻云河及外部野区接口；只改变取景与相机，不重建地貌。"
   },
   {
     "id": "MAP-B5",
