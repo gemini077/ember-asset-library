@@ -997,7 +997,7 @@
   {
     "id": "MAP-C8",
     "label": "C8",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "红方基地·真人水晶台冲塔机位",
     "production_order": 23,
     "dependency": "塔体已确认；先做红方基地地面，三级台、晶体和三铜环定型。",
@@ -1019,7 +1019,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C8",
-    "blocked": true
+    "blocked": false,
+    "review_note": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T16:55:53Z",
+      "summary": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。"
+    }
   },
   {
     "id": "MAP-C9",
@@ -1050,7 +1056,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
-    "blocked": true
+    "blocked": true,
+    "review_note": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T16:55:53Z",
+      "summary": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。"
+    }
   },
   {
     "id": "MAP-B10",
@@ -1087,7 +1099,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
-    "blocked": true
+    "blocked": true,
+    "review_note": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T16:55:53Z",
+      "summary": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。"
+    }
   },
   {
     "id": "MAP-B11",
@@ -1128,7 +1146,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
-    "blocked": true
+    "blocked": true,
+    "review_note": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T16:55:53Z",
+      "summary": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。"
+    }
   },
   {
     "id": "MAP-A1",
@@ -1271,7 +1295,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "G04-01/02地面通过；两处赤岩犀视觉体量同源，旧铜坊及悬阙林独立。三片野区高位及其余小营地未完成，保持全图锁定；正式区域图通过后核对路线及资源坐标，不根据地面单图补造。",
+    "review_note": "G04三张局部营地已验收但区域高位及小怪坐标未齐；全图不得自行布置小怪营地或假定远端路径。基地三级实台及三环承托已复审，待C8/C9和B10/B11正式图再核。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1454,7 +1478,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "G04-01/02地面通过；两处赤岩犀视觉体量同源，旧铜坊及悬阙林独立。三片野区高位及其余小营地未完成，保持全图锁定；正式区域图通过后核对路线及资源坐标，不根据地面单图补造。",
+    "review_note": "G04三张局部营地已验收但区域高位及小怪坐标未齐；全图不得自行布置小怪营地或假定远端路径。基地三级实台及三环承托已复审，待C8/C9和B10/B11正式图再核。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1529,7 +1553,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
     "blocked": true,
-    "review_note": "G04-01/02局部营地通过；G04-03复审V4，G04-05复审V3。G04-04/05/06区域接口及小营地坐标证据仍未齐，G04总验收未通过。"
+    "review_note": "G04-01/02/03局部地面母图齐备；G04-04/05/06区域高位暂锁定，原因：原地图文本确认大营地归属及小怪种类/数量，但小怪实际营地坐标与各远端接点尚未核定；不可凭高位图自动补设计。先推进独立的C8基地；G04总验收保持未通过。"
   },
   {
     "id": "MAP-G05",
