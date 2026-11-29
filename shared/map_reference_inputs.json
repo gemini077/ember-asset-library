@@ -670,8 +670,8 @@
         "usage": "必须：云河到坑入口的衔接。"
       },
       {
-        "ref": "新D2",
-        "usage": "仅锁同一穹主的造型、材质与姿态，不继承旧板人体比例。"
+        "ref": "R09",
+        "usage": "仅锁同一穹主沉睡造型、闭眼、冠袍、左手古印及右手低垂；不锁尺寸。"
       },
       {
         "ref": "G01-02 共用材质与动作尺度",
@@ -680,18 +680,18 @@
       },
       {
         "ref": "G03-02",
-        "usage": "必须：通过的真人、完整古树树冠与穹主实景尺度，锁实际体量、岩基和环带；不复制演员或机位。",
+        "usage": "必须：树冠级巨物视觉体量、原岩基、环带及真人环境比例；不复制演员、觉醒姿态或机位。",
         "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C5",
     "blocked": true,
-    "review_note": "待G03通过后继承真实体量，不按旧D2比例生产。",
+    "review_note": "后续生产复审：去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡。待实际成图验收，不提前通过。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:03:21Z",
-      "summary": "继承G03-02通过的树冠级巨物真实体量，废止旧4.5–5.2米设计。"
+      "version": 3,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡"
     }
   },
   {
@@ -716,8 +716,8 @@
         "usage": "必须：上半云河入口。"
       },
       {
-        "ref": "新D2",
-        "usage": "仅锁同一穹主的造型、材质与姿态，不继承旧板人体比例。"
+        "ref": "R09",
+        "usage": "仅锁同一穹主沉睡造型、闭眼、冠袍、左手古印及右手低垂；不锁尺寸。"
       },
       {
         "ref": "R01",
@@ -730,18 +730,18 @@
       },
       {
         "ref": "G03-02",
-        "usage": "必须：通过的真人、完整古树树冠与穹主实景尺度，锁实际体量、岩基和环带；不复制演员或机位。",
+        "usage": "必须：树冠级巨物视觉体量、原岩基、环带及真人环境比例；不复制演员、觉醒姿态或机位。",
         "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B6",
     "blocked": true,
-    "review_note": "待G03通过后继承真实体量，不按旧D2比例生产。",
+    "review_note": "后续生产复审：去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡。待实际成图验收，不提前通过。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:03:21Z",
-      "summary": "继承G03-02通过的树冠级巨物真实体量，废止旧4.5–5.2米设计。"
+      "version": 3,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡"
     }
   },
   {
@@ -759,11 +759,27 @@
       {
         "ref": "新D3",
         "usage": "必须：已验收的同一中立资源实体形态。"
+      },
+      {
+        "ref": "G03-01",
+        "usage": "固定空场岩基、原石板、三入口及树影的恢复证据，不复制其机位。",
+        "evidence_task": "G03-01"
+      },
+      {
+        "ref": "G03-03",
+        "usage": "必须：石卫真人尺度、站位、双足和绕行验证，不复制演员或机位。",
+        "evidence_task": "G03-03"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B7",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "同机位清除巨型穹主及专属投影，恢复原岩基及被遮挡环境；新增空场与石卫同框尺度证据"
+    },
+    "review_note": "后续生产复审：同机位清除巨型穹主及专属投影，恢复原岩基及被遮挡环境；新增空场与石卫同框尺度证据。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-B8",
@@ -797,7 +813,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B8",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "补足C6左岸草阵高差和真实进出路线校验，保留右独立野口与原河槽"
+    },
+    "review_note": "后续生产复审：补足C6左岸草阵高差和真实进出路线校验，保留右独立野口与原河槽。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-C7",
@@ -809,7 +831,7 @@
     "reference_order": [
       {
         "ref": "新D4",
-        "usage": "仅锁正式五类野怪造型与材质；不采用集合板展示比例。实际尺寸按本任务正文及已确认地面。"
+        "usage": "仅锁青灯守单体造型及材质，不采用集合板展示比例；总高0.875米。"
       },
       {
         "ref": "R01",
@@ -827,7 +849,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C7",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "单营地去掉其他野怪名称及比例指令，保留三出口及半人高尺度"
+    },
+    "review_note": "后续生产复审：单营地去掉其他野怪名称及比例指令，保留三出口及半人高尺度。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-B9",
@@ -843,7 +871,7 @@
       },
       {
         "ref": "新D4",
-        "usage": "仅锁正式五类野怪造型与材质；不采用集合板展示比例。实际尺寸按本任务正文及已确认地面。"
+        "usage": "仅锁青灯守单体造型及材质，不采用集合板展示比例；总高0.875米。"
       },
       {
         "ref": "R01",
@@ -857,7 +885,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B9",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "单营地去掉其他野怪名称及比例指令，保留三出口及半人高尺度"
+    },
+    "review_note": "后续生产复审：单营地去掉其他野怪名称及比例指令，保留三出口及半人高尺度。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-C8",
@@ -1029,16 +1063,8 @@
         "usage": "已确认区域高位形态与位置"
       },
       {
-        "ref": "新B5",
-        "usage": "区域高位正式参考；B5/B7仅用于资源状态一致性，不在本全图出现"
-      },
-      {
         "ref": "新B6",
         "usage": "已确认区域高位形态与位置"
-      },
-      {
-        "ref": "新B7",
-        "usage": "区域高位正式参考；B5/B7仅用于资源状态一致性，不在本全图出现"
       },
       {
         "ref": "新B8",
@@ -1105,10 +1131,6 @@
         "usage": "资源实际形体和尺度"
       },
       {
-        "ref": "新D2",
-        "usage": "资源实际形体和尺度"
-      },
-      {
         "ref": "新D4",
         "usage": "仅锁正式五类野怪造型与材质；不采用集合板展示比例。实际尺寸按本任务正文及已确认地面。"
       },
@@ -1133,11 +1155,22 @@
       {
         "ref": "补齐G06",
         "usage": "对应已验收的补充场景与接口证据"
+      },
+      {
+        "ref": "G03-02",
+        "usage": "必须：穹主相对原古树、建筑与环带的树冠级巨物视觉比例，仅锁尺度，不复制演员和觉醒状态。",
+        "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/A1",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
+    },
+    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-A2",
@@ -1165,10 +1198,6 @@
         "usage": "必须：已验收的同一中立资源实体形态。"
       },
       {
-        "ref": "新D2",
-        "usage": "必须：已验收的同一中立资源实体形态。"
-      },
-      {
         "ref": "新B1",
         "usage": "已确认区域高位形态与位置"
       },
@@ -1185,16 +1214,8 @@
         "usage": "已确认区域高位形态与位置"
       },
       {
-        "ref": "新B5",
-        "usage": "区域高位正式参考；B5/B7仅用于资源状态一致性，不在本全图出现"
-      },
-      {
         "ref": "新B6",
         "usage": "已确认区域高位形态与位置"
-      },
-      {
-        "ref": "新B7",
-        "usage": "区域高位正式参考；B5/B7仅用于资源状态一致性，不在本全图出现"
       },
       {
         "ref": "新B8",
@@ -1281,11 +1302,22 @@
       {
         "ref": "补齐G06",
         "usage": "对应已验收的补充场景与接口证据"
+      },
+      {
+        "ref": "G03-02",
+        "usage": "必须：穹主相对原古树、建筑与环带的树冠级巨物视觉比例，仅锁尺度，不复制演员和觉醒状态。",
+        "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/A2",
-    "blocked": true
+    "blocked": true,
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:49:59Z",
+      "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
+    },
+    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。"
   },
   {
     "id": "MAP-R01",
@@ -1345,7 +1377,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G03",
     "blocked": true,
-    "review_note": "G03-01地面与G03-02穹主V5视觉尺度已通过；G03-03石卫同框及绕行仍待验收，G03总门槛未通过。"
+    "review_note": "G03-01/02通过；G03-03已复审V2，待石卫尺度与绕行验证，G03保持未通过。"
   },
   {
     "id": "MAP-G04",
