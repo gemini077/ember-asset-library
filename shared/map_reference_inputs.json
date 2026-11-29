@@ -176,13 +176,15 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C1",
     "blocked": false,
-    "review_note": "第三版正式通过。锁定中路宽阔连续白石主路、画面左侧下沉坡面及低位云河石床、坡口远侧高草与残墙、左侧古树与树影、远端朱砂鸣霄磬独立塔基和通路。坡顶侧向接入净宽及塔背完整绕行留C2及B1/G05-01验证；不可将此单视图当作完整双河口或精确工程坐标。原1672×941非生成式放大至2560×1440，未重绘。",
+    "review_note": "第三版正式通过。锁定中路宽阔连续白石主路、画面左侧下沉坡面及低位云河石床、坡口远侧高草与残墙、左侧古树与树影、远端朱砂鸣霄磬独立塔基和通路。坡顶侧向接入净宽及塔背完整绕行留C2及B1/G05-01验证；不可将此单视图当作完整双河口或精确工程坐标。原1672×941非生成式放大至2560×1440，未重绘。 C8 V3退回复审：本图沿用旧4米塔高提示词；正式图保留，不认定塔尺寸合格。G05十八塔总验收前逐图核对实际大小和占地，必要时仅局部替换塔及投影，不重做地貌。",
     "path": "assets/scenes/yunyuan-C1-central-mid-lane.png",
     "url": "https://drive.google.com/file/d/1cu3DLtwBN1-KynMcWHkR5GqRtGkFRoKd/view",
     "width": 2560,
     "height": 1440,
     "approved": true,
-    "hasOriginal": true
+    "hasOriginal": true,
+    "approval_scope": "已通过地形、材质与局部通路保留；塔体尺寸须复核，不作为新塔尺度母图。",
+    "tower_scale_review_required": true
   },
   {
     "id": "MAP-C2",
@@ -214,13 +216,15 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C2",
     "blocked": false,
-    "review_note": "五选一正式通过第4张。继承C1古树、铜包石柱、断墙、高草入口、下行石坡与远端朱砂鸣霄磬，低机位前景留出连续真人交锋地面；侧向角度变化有限，不作真正横向反拍，不作为双河口完整验收或塔后绕行精确证据。云河仍采用实心白石地面、低位薄云气，不继承局部似水反光。G05-01补验画外河口，B1校验两侧接口。原1672×941非生成式等比适配至2560×1440，未重绘。",
+    "review_note": "五选一正式通过第4张。继承C1古树、铜包石柱、断墙、高草入口、下行石坡与远端朱砂鸣霄磬，低机位前景留出连续真人交锋地面；侧向角度变化有限，不作真正横向反拍，不作为双河口完整验收或塔后绕行精确证据。云河仍采用实心白石地面、低位薄云气，不继承局部似水反光。G05-01补验画外河口，B1校验两侧接口。原1672×941非生成式等比适配至2560×1440，未重绘。 C8 V3退回复审：本图沿用旧4米塔高提示词；正式图保留，不认定塔尺寸合格。G05十八塔总验收前逐图核对实际大小和占地，必要时仅局部替换塔及投影，不重做地貌。",
     "path": "assets/scenes/yunyuan-C2-mid-lane-low-angle.png",
     "url": "https://drive.google.com/file/d/1F0N957iBYN92QJi1Qe07CoQFw9F9Qnxo/view",
     "width": 2560,
     "height": 1440,
     "approved": true,
-    "hasOriginal": true
+    "hasOriginal": true,
+    "approval_scope": "已通过地形、材质与局部通路保留；塔体尺寸须复核，不作为新塔尺度母图。",
+    "tower_scale_review_required": true
   },
   {
     "id": "MAP-B1",
@@ -261,13 +265,15 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B1",
     "blocked": false,
-    "review_note": "第二轮五选一，采用第2张。中路连续，左上坡口与上半实心河床接合，右下墙体开口与宽坡、石床、高草野口相连，古树及两侧非镜像草墙关系可辨，远端鸣霄磬独立并有外围通路。右侧坡度、净宽与精确坐标仍有透视不确定性，以正式地面参考和后续场景交叉核验，不将单张视图当工程测绘。原1672×941非生成式适配2560×1440，未重绘。",
+    "review_note": "第二轮五选一，采用第2张。中路连续，左上坡口与上半实心河床接合，右下墙体开口与宽坡、石床、高草野口相连，古树及两侧非镜像草墙关系可辨，远端鸣霄磬独立并有外围通路。右侧坡度、净宽与精确坐标仍有透视不确定性，以正式地面参考和后续场景交叉核验，不将单张视图当工程测绘。原1672×941非生成式适配2560×1440，未重绘。 C8 V3退回复审：本图沿用旧4米塔高提示词；正式图保留，不认定塔尺寸合格。G05十八塔总验收前逐图核对实际大小和占地，必要时仅局部替换塔及投影，不重做地貌。",
     "path": "assets/scenes/yunyuan-B1-central-mid-lane-overlook.png",
     "url": "https://drive.google.com/file/d/1RsVmzPScU_jwtTHiVJ2RwF7sT0Z60Lrr/view",
     "width": 2560,
     "height": 1440,
     "approved": true,
-    "hasOriginal": true
+    "hasOriginal": true,
+    "approval_scope": "已通过地形、材质与局部通路保留；塔体尺寸须复核，不作为新塔尺度母图。",
+    "tower_scale_review_required": true
   },
   {
     "id": "MAP-B2",
@@ -304,7 +310,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B2",
     "blocked": false,
-    "review_note": "单张结构校验通过。继承G02-01左侧连续外缘护墙与云海、内侧古树厚墙、两处高草及较窄野口；主路宽阔连续圆弧转折，无第三条同宽主路、塔或架空分岔。接受近直角圆弧过渡，远端受树冠遮挡，精确角度和草内站位不作测绘结论。原1672×941非生成式等比适配2560×1440，未重绘。",
+    "review_note": "单张结构校验通过。继承G02-01左侧连续外缘护墙与云海、内侧古树厚墙、两处高草及较窄野口；主路宽阔连续圆弧转折，无第三条同宽主路、塔或架空分岔。接受近直角圆弧过渡，远端受树冠遮挡，精确角度和草内站位不作测绘结论。原1672×941非生成式等比适配2560×1440，未重绘。 C8尺度复审：本图原验收无塔，不需要因塔高修改地形；若总图出现既定塔位，以新尺度核对占地。",
     "path": "assets/scenes/yunyuan-B2-upper-lane-overlook.png",
     "url": "https://drive.google.com/file/d/1pSyfj8ytrGhhljyDNlaRgVx6rK-9opND/view",
     "width": 2560,
@@ -348,7 +354,9 @@
     "height": 1440,
     "approved": true,
     "hasOriginal": true,
-    "review_note": "单张校验通过。前景宽阔硬地与右侧沿崖主路连续折转，内侧古树裸露根系、残墙、两处高草及独立林间石阶野口，与上路圆弧高廊有区别；无云河、青灯守。远端鸣霄磬阵营及精确塔位、完整L形平面和草内站位留B3交叉验证，不把地面透视当测绘。原1672×941非生成式适配2560×1440，未重绘。"
+    "review_note": "单张校验通过。前景宽阔硬地与右侧沿崖主路连续折转，内侧古树裸露根系、残墙、两处高草及独立林间石阶野口，与上路圆弧高廊有区别；无云河、青灯守。远端鸣霄磬阵营及精确塔位、完整L形平面和草内站位留B3交叉验证，不把地面透视当测绘。原1672×941非生成式适配2560×1440，未重绘。 C8 V3退回复审：本图沿用旧4米塔高提示词；正式图保留，不认定塔尺寸合格。G05十八塔总验收前逐图核对实际大小和占地，必要时仅局部替换塔及投影，不重做地貌。",
+    "approval_scope": "已通过地形、材质与局部通路保留；塔体尺寸须复核，不作为新塔尺度母图。",
+    "tower_scale_review_required": true
   },
   {
     "id": "MAP-B3",
@@ -390,7 +398,9 @@
     "height": 1440,
     "approved": true,
     "hasOriginal": true,
-    "review_note": "单张通过。与C10及R04的局部关系一致：左侧来路向右上连续折转，外缘白石护墙与崖下云海，内侧古树裸根、残墙、两处高草和较窄林间野口；无第三条同宽主路或云河。野口石阶在高位图中弱化，后续地面镜头以C10为准；远端鸣霄磬阵营、精确位置与绕行净宽留全图统一核对，不视为工程测绘。1672×941非生成式适配2560×1440，未重绘。"
+    "review_note": "单张通过。与C10及R04的局部关系一致：左侧来路向右上连续折转，外缘白石护墙与崖下云海，内侧古树裸根、残墙、两处高草和较窄林间野口；无第三条同宽主路或云河。野口石阶在高位图中弱化，后续地面镜头以C10为准；远端鸣霄磬阵营、精确位置与绕行净宽留全图统一核对，不视为工程测绘。1672×941非生成式适配2560×1440，未重绘。 C8 V3退回复审：本图沿用旧4米塔高提示词；正式图保留，不认定塔尺寸合格。G05十八塔总验收前逐图核对实际大小和占地，必要时仅局部替换塔及投影，不重做地貌。",
+    "approval_scope": "已通过地形、材质与局部通路保留；塔体尺寸须复核，不作为新塔尺度母图。",
+    "tower_scale_review_required": true
   },
   {
     "id": "MAP-C3",
@@ -1007,9 +1017,8 @@
         "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "G01-02 共用材质与动作尺度",
@@ -1020,11 +1029,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C8",
     "blocked": false,
-    "review_note": "V2退回：放大检查只能清楚辨认两道铜环，上环无可见承托，晶座外粗大支柱妨碍攻击及绕行判断；三级台的最高层净地亦未证实。V3明确三个可数实体环、各自支点、低位可攻击裸露晶面和三层真实平台。三环倾角和约3米净宽为本次制作方案，不是原地图实测。失败候选不归档、不供蓝方工艺参考。",
+    "review_note": "V3退回：旧4米塔高导致景观化；V4全局塔高试验7–8米，优先7米；保持正式鸣霄磬造型及三环核心，复核占地与攻击空间。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T17:05:18Z",
-      "summary": "三道可数独立实体铜环、各环承托、低位裸露晶面、晶座外连续净地与三级实台重新校验。"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "V3退回：旧4米塔高导致景观化；V4全局塔高试验7–8米，优先7米；保持正式鸣霄磬造型及三环核心，复核占地与攻击空间。；参考图改用R11，去除旧人体标尺。"
     }
   },
   {
@@ -1044,9 +1053,8 @@
         "usage": "只锁三级台、三铜环工艺，不复制红方布局。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "G01-02 共用材质与动作尺度",
@@ -1057,11 +1065,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
     "blocked": true,
-    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
+    "review_note": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T17:05:18Z",
-      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。；参考图改用R11，去除旧人体标尺。"
     }
   },
   {
@@ -1081,9 +1089,8 @@
         "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "补齐基地三路入口",
@@ -1100,11 +1107,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
+    "review_note": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T17:05:18Z",
-      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。；参考图改用R11，去除旧人体标尺。"
     }
   },
   {
@@ -1128,9 +1135,8 @@
         "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "补齐基地三路入口",
@@ -1147,11 +1153,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
+    "review_note": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T17:05:18Z",
-      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。；参考图改用R11，去除旧人体标尺。"
     }
   },
   {
@@ -1167,9 +1173,8 @@
         "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "新B1",
@@ -1291,11 +1296,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A1",
     "blocked": true,
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T16:26:10Z",
-      "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。；参考图改用R11，去除旧人体标尺。"
     },
-    "review_note": "C8 V2退回后的全图复审：现有三环、实台与区域继承约束保留；全图只能继承最终通过的B10/B11及对应三路入口证据，未通过的核心装置不得进入总图。待正式基地资产完成再核对。",
+    "review_note": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1350,9 +1355,8 @@
         "usage": "仅核对原始非镜像拓扑，不覆盖最终A1及接口坐标。"
       },
       {
-        "ref": "已确认鸣霄磬",
-        "usage": "必须：G01-01正式定型板，锁残石架、三组承重链、折磬及独立塔基；尺寸按正文，不继承展示比例。",
-        "evidence_task": "G01-01"
+        "ref": "R11",
+        "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
         "ref": "新D1",
@@ -1474,11 +1478,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A2",
     "blocked": true,
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T16:26:10Z",
-      "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
+      "version": 4,
+      "updated_at": "2026-11-29T17:14:26Z",
+      "summary": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。；参考图改用R11，去除旧人体标尺。"
     },
-    "review_note": "C8 V2退回后的全图复审：现有三环、实台与区域继承约束保留；全图只能继承最终通过的B10/B11及对应三路入口证据，未通过的核心装置不得进入总图。待正式基地资产完成再核对。",
+    "review_note": "统一基地及总图鸣霄磬新尺度；废止旧板人体比例，继承最终通过的同源塔体视觉尺度及塔位，不改道路地貌。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1526,7 +1530,8 @@
     "name": "塔体与共用细节",
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
-    "blocked": true
+    "blocked": true,
+    "review_note": "G01造型、材质与动作样段通过；鸣霄磬旧尺寸废止，7–8米为试验目标，尚需C8与十八塔位置、占地及绕行校验。"
   },
   {
     "id": "MAP-G02",
@@ -1562,7 +1567,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "C7营地地面通过，B9区域连接待制作；基地接口与十八塔总复核仍未完成。"
+    "review_note": "基地C8退回，统一鸣霄磬尺度试验，五张旧道路资产的塔体待专项复审。G05总验收保持未通过，地形通过记录保留。"
   },
   {
     "id": "MAP-G06",
