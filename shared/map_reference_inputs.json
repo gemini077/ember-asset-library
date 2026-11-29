@@ -1271,7 +1271,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审；待实际成图。",
+    "review_note": "G04-01局部营地已通过，旧铜坊地面视觉及赤岩犀体量可继承；远端接口与小营地尚未完成，G04仍锁定。总图现有约束保留，待区域证据通过再逐项复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1454,7 +1454,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审；待实际成图。",
+    "review_note": "G04-01局部营地已通过，旧铜坊地面视觉及赤岩犀体量可继承；远端接口与小营地尚未完成，G04仍锁定。总图现有约束保留，待区域证据通过再逐项复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1529,7 +1529,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
     "blocked": true,
-    "review_note": "三处地面、三处高位提示词已复审。原D4地图赤岩犀达到成人肩部以上，旧腰高描述废止；R10仅锁造型。其余小怪营地独立落位仍待证据，不提前通过G04。"
+    "review_note": "G04-01局部营地通过；G04-02复审V4，G04-04复审V3。三片区域全接口及小营地坐标仍待核验，G04总验收不通过。"
   },
   {
     "id": "MAP-G05",
