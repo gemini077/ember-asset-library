@@ -865,7 +865,7 @@
       "updated_at": "2026-11-29T14:35:49Z",
       "summary": "V3未通过：改为三条实际走位证据；左草口沿原岸面绕断墙接后方小路，右野口显示完整河床坡脚，禁止新增捷径。"
     },
-    "review_note": "B8 V4区域画面通过：中路宽坡与低位石床、纵向云流、左岸草口同标高硬地、右岸树根旁石阶与坡道可读；草阵后方绕墙路线仍遮挡。只锁本图可见地形，不声称整条左岸通路已证实。新增G05-04单一地面补图，不重生B8。1672×941非生成式适配2560×1440。",
+    "review_note": "B8区域图与G05-04地面补图共同确认左岸草口落脚、绕墙及后方局部小路；右岸坡脚和中路宽坡保留；未知远端连接待全图核验。",
     "approved": true,
     "hasOriginal": true,
     "output_image": {
@@ -886,7 +886,7 @@
   {
     "id": "MAP-C7",
     "label": "C7",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "蓝方上半野区·真人青灯守营地",
     "production_order": 21,
     "dependency": "D4通过，R01核对蓝上野区方位，先做林苑地面。",
@@ -920,13 +920,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C7",
-    "blocked": true,
+    "blocked": false,
     "prompt_revision": {
-      "version": 4,
-      "updated_at": "2026-11-29T14:47:20Z",
-      "summary": "B8 V4区域通过；新增G05-04左岸绕墙补证，保持原三出口与青灯守尺度。"
+      "version": 5,
+      "updated_at": "2026-11-29T15:25:40Z",
+      "summary": "G05-04通过后复审：六图职责独立，明确前景林道计入三个出口，青灯守以0.875米及同深度建筑为尺度，禁止复制河口草墙、虚构捷径或扩大灯体。"
     },
-    "review_note": "已复审B8实际地形，待G05-04左岸接口证据通过后制作。",
+    "review_note": "G05-04通过后复审：六图职责独立，明确前景林道计入三个出口，青灯守以0.875米及同深度建筑为尺度，禁止复制河口草墙、虚构捷径或扩大灯体。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -975,11 +975,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/B9",
     "blocked": true,
     "prompt_revision": {
-      "version": 4,
-      "updated_at": "2026-11-29T14:47:20Z",
-      "summary": "B8 V4区域通过；新增G05-04左岸绕墙补证，保持原三出口与青灯守尺度。"
+      "version": 5,
+      "updated_at": "2026-11-29T15:25:40Z",
+      "summary": "G05-04通过后复审：前景来路计入三出口，继承C7地面几何及半人高青灯守；河口仅真实视锥可见时出现，不复制草墙或新增路径。"
     },
-    "review_note": "已复审B8实际地形，待G05-04左岸接口证据通过后制作。",
+    "review_note": "G05-04通过后复审：前景来路计入三出口，继承C7地面几何及半人高青灯守；河口仅真实视锥可见时出现，不复制草墙或新增路径。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1266,7 +1266,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "B8 V4可见几何已通过；G05-04左岸绕墙接口待证据，G05总门槛保持锁定；待正式补图后核对全图道路，不发明捷径。",
+    "review_note": "G05-04局部左岸绕墙接口通过；整体远端路线待总图地形与拓扑核验。保留最终区域母图及资源时态依赖，待C7/B9通过后复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1449,7 +1449,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "B8 V4可见几何已通过；G05-04左岸绕墙接口待证据，G05总门槛保持锁定；待正式补图后核对全图道路，不发明捷径。",
+    "review_note": "G05-04局部左岸绕墙接口通过；整体远端路线待总图地形与拓扑核验。保留最终区域母图及资源时态依赖，待C7/B9通过后复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1532,7 +1532,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "B8区域母图已通过，G05-04左岸绕墙接口待证据；基地接口和十八塔总复核仍未完成。"
+    "review_note": "B8区域及G05-04左岸局部补证已通过；蓝上林苑三出口、两座基地接口及十八塔总复核仍待完成。"
   },
   {
     "id": "MAP-G06",
