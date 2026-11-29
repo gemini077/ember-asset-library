@@ -775,11 +775,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/B7",
     "blocked": true,
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "同机位清除巨型穹主及专属投影，恢复原岩基及被遮挡环境；新增空场与石卫同框尺度证据"
+      "version": 3,
+      "updated_at": "2026-11-29T11:58:15Z",
+      "summary": "继承G03-03正确身体比例，刷新待战姿态而非合影；保持攻城实体与低位拳头，禁止背碑代替身高"
     },
-    "review_note": "后续生产复审：同机位清除巨型穹主及专属投影，恢复原岩基及被遮挡环境；新增空场与石卫同框尺度证据。待实际成图验收，不提前通过。"
+    "review_note": "同步G03-03 V3复审：B7保留原同机位局部编辑及资源时态，待G03-03正式验收后才能锁体量、脚下位置与动作空间；不提前放行。"
   },
   {
     "id": "MAP-B8",
@@ -1377,7 +1377,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G03",
     "blocked": true,
-    "review_note": "G03-01/02通过；G03-03已复审V2，待石卫尺度与绕行验证，G03保持未通过。"
+    "review_note": "G03-01/02已通过，G03-03 V2退回，V3重新验证石卫身体比例、待战重心、攻击可达与绕行；G03总门槛保持未通过。"
   },
   {
     "id": "MAP-G04",
