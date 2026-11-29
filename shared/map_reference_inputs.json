@@ -1108,7 +1108,7 @@
       },
       {
         "ref": "补齐基地三路入口",
-        "usage": "必须：C9画外尚未确认的入口及守塔位置。",
+        "usage": "必须：通过的蓝方北向上路坡顶反打补图，仅锁北向坡顶、护墙和坡脚接入广场；不证明东向远端或全部三路。",
         "evidence_task": "G05-02",
         "conditional_evidence": true
       },
@@ -1121,11 +1121,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "继承C9正式蓝方实际地标、三段主阶及平缓环架；取消旧倾角冲突，55°高位核验顶层净地及三路实际接口。",
+    "review_note": "G05-02 V8退回复审：B10锁最终通过的北向坡顶反打；修正高位观察方向与近远关系，东向远端仍待验证。",
     "prompt_revision": {
-      "version": 9,
-      "updated_at": "2026-11-29T18:36:18Z",
-      "summary": "继承C9正式蓝方实际地标、三段主阶及平缓环架；取消旧倾角冲突，55°高位核验顶层净地及三路实际接口。"
+      "version": 10,
+      "updated_at": "2026-11-29T18:50:32Z",
+      "summary": "G05-02 V8退回复审：B10锁最终通过的北向坡顶反打；修正高位观察方向与近远关系，东向远端仍待验证。"
     }
   },
   {
@@ -1167,7 +1167,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "C9通过后复审：红方仍以C8同地点地貌及原斜环工艺为准，不套蓝方平缓环架；上环背面、顶层净地及三路接口仍需本方证据，保留当前正文，待B10完成后复审。",
+    "review_note": "G05-02 V8退回复审：北向坡顶与上路实际连接未验收；保留本方正式地貌，不以低处正面图代替外侧道路证据。红方入口补图已同步强化反打机位；全图须等待各方实际接口与高位证据。",
     "prompt_revision": {
       "version": 8,
       "updated_at": "2026-11-29T18:17:08Z",
@@ -1314,7 +1314,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C8/C9局部地面已通过，红蓝各自地貌与环架不互换；三路接口、顶层攻击环带、五张旧道路塔尺度与十八塔占地仍待区域证据，不提前总验收。",
+    "review_note": "G05-02 V8退回复审：北向坡顶与上路实际连接未验收；保留本方正式地貌，不以低处正面图代替外侧道路证据。红方入口补图已同步强化反打机位；全图须等待各方实际接口与高位证据。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1496,7 +1496,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C8/C9局部地面已通过，红蓝各自地貌与环架不互换；三路接口、顶层攻击环带、五张旧道路塔尺度与十八塔占地仍待区域证据，不提前总验收。",
+    "review_note": "G05-02 V8退回复审：北向坡顶与上路实际连接未验收；保留本方正式地貌，不以低处正面图代替外侧道路证据。红方入口补图已同步强化反打机位；全图须等待各方实际接口与高位证据。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
