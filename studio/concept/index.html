@@ -142,6 +142,7 @@ function mapProductionQueue(parent){
   if(!by.has(id)||seen.has(id)||visiting.has(id))return;
   visiting.add(id);
   const v=by.get(id);
+  if(v.kind==="验收门槛")for(const task of v.raw.production_tasks||[])add(task.id);
   if(v.kind==="补充制作")for(const dep of v.raw.requires||[])if(extras.has(dep))add(dep);
   if(v.kind==="地图资产")for(const dep of v.raw.release_requires||[])if(extras.has(dep))add(dep);
   visiting.delete(id);seen.add(id);out.push(v);
