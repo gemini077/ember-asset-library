@@ -1020,11 +1020,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C8",
     "blocked": false,
-    "review_note": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。",
+    "review_note": "V2退回：放大检查只能清楚辨认两道铜环，上环无可见承托，晶座外粗大支柱妨碍攻击及绕行判断；三级台的最高层净地亦未证实。V3明确三个可数实体环、各自支点、低位可攻击裸露晶面和三层真实平台。三环倾角和约3米净宽为本次制作方案，不是原地图实测。失败候选不归档、不供蓝方工艺参考。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T16:55:53Z",
-      "summary": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。"
+      "version": 3,
+      "updated_at": "2026-11-29T17:05:18Z",
+      "summary": "三道可数独立实体铜环、各环承托、低位裸露晶面、晶座外连续净地与三级实台重新校验。"
     }
   },
   {
@@ -1057,11 +1057,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
     "blocked": true,
-    "review_note": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。",
+    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T16:55:53Z",
-      "summary": "基地前置复审：三级真实水平战斗台、成人踏步、三实体铜环承托与环台净地；锁中路来向及实际可见入口，塔与核心分离，画外接口补证。"
+      "version": 3,
+      "updated_at": "2026-11-29T17:05:18Z",
+      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
     }
   },
   {
@@ -1100,11 +1100,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。",
+    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T16:55:53Z",
-      "summary": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。"
+      "version": 3,
+      "updated_at": "2026-11-29T17:05:18Z",
+      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
     }
   },
   {
@@ -1147,11 +1147,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。",
+    "review_note": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。",
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T16:55:53Z",
-      "summary": "基地高位前置复审：锁地面台阶、实体三环承托、三路各自证据及相机方向；待实际C8/C9与入口补图后再定稿。"
+      "version": 3,
+      "updated_at": "2026-11-29T17:05:18Z",
+      "summary": "C8 V2退回后复审：统一三独立实体环与各自承托、低位攻击面和外围净地；等待对应基地地面正式验收。"
     }
   },
   {
@@ -1295,7 +1295,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "G04三张局部营地已验收但区域高位及小怪坐标未齐；全图不得自行布置小怪营地或假定远端路径。基地三级实台及三环承托已复审，待C8/C9和B10/B11正式图再核。",
+    "review_note": "C8 V2退回后的全图复审：现有三环、实台与区域继承约束保留；全图只能继承最终通过的B10/B11及对应三路入口证据，未通过的核心装置不得进入总图。待正式基地资产完成再核对。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1478,7 +1478,7 @@
       "updated_at": "2026-11-29T16:26:10Z",
       "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "G04三张局部营地已验收但区域高位及小怪坐标未齐；全图不得自行布置小怪营地或假定远端路径。基地三级实台及三环承托已复审，待C8/C9和B10/B11正式图再核。",
+    "review_note": "C8 V2退回后的全图复审：现有三环、实台与区域继承约束保留；全图只能继承最终通过的B10/B11及对应三路入口证据，未通过的核心装置不得进入总图。待正式基地资产完成再核对。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
