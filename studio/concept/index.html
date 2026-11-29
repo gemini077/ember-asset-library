@@ -136,11 +136,20 @@ function mapProductionQueue(parent){
  // Insert local verification immediately before the main task it unlocks.
  const before={C1:["G01-01","G01-02","G01"],B1:["G05-01"],B2:["G02-01","G02"],C5:["G03-01","G03-02","G03-03","G03"],C8:["G04-01","G04-04","G04-02","G04-05","G04-03","G04-06","G04"],B10:["G05-02"],B11:["G05-03"],A1:["G05","G06"]};
  const by=new Map([...all.map(x=>[x.no,x]),...extras]),seen=new Set(),out=[];
- const add=id=>{if(by.has(id)&&!seen.has(id)){seen.add(id);out.push(by.get(id));}};
+ // Insert supplemental dependencies from the live records before their consumer.
+ const visiting=new Set();
+ const add=id=>{
+  if(!by.has(id)||seen.has(id)||visiting.has(id))return;
+  visiting.add(id);
+  const v=by.get(id);
+  if(v.kind==="补充制作")for(const dep of v.raw.requires||[])if(extras.has(dep))add(dep);
+  if(v.kind==="地图资产")for(const dep of v.raw.release_requires||[])if(extras.has(dep))add(dep);
+  visiting.delete(id);seen.add(id);out.push(v);
+ };
  for(const a of main){for(const id of before[a.no]||[])add(id);add(a.no);for(const task of a.raw.verification_tasks||[])add(task.id);}
  // Future supplemental tasks are never silently omitted or placed after the final maps.
  const remaining=[...by.keys()].filter(id=>!seen.has(id)),tail=out.findIndex(x=>x.no==="A1");
- if(remaining.length){const pending=remaining.map(id=>by.get(id));out.splice(tail<0?out.length:tail,0,...pending);}
+ if(remaining.length){const start=out.length;for(const id of remaining)add(id);const pending=out.splice(start);out.splice(tail<0?out.length:tail,0,...pending);}
  return out;
 }
 function mapNextProduction(queue){
