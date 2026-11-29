@@ -948,7 +948,7 @@
   {
     "id": "MAP-B9",
     "label": "B9",
-    "status": "待制作",
+    "status": "已通过",
     "name": "蓝方上半野区·青灯守林苑",
     "production_order": 22,
     "dependency": "C7/D4通过且林苑三出口和相邻路径全部确认。",
@@ -984,9 +984,9 @@
       "updated_at": "2026-11-29T16:10:13Z",
       "summary": "C7通过后复审：锁定地面实图两棵古树、左前草口、左后野路和右后河向坡道；五图分工，去除多物种D4重复参考；高位保持青灯守原落位与半人高视觉体量。"
     },
-    "review_note": "C7通过后复审：锁定地面实图两棵古树、左前草口、左后野路和右后河向坡道；五图分工，去除多物种D4重复参考；高位保持青灯守原落位与半人高视觉体量。",
-    "approved": false,
-    "hasOriginal": false,
+    "review_note": "B9 V6区域视觉通过：C7两株古树、左草口、三处独立主路及青灯守原落位和视觉体量连续。右后坡道末端被树冠遮挡，不能证明与云河全程接合；左后林道远端也留全图拓扑复核，不新增捷径。0.875米为设计目标非实测。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
     "release_requires": [
       "C7",
       "D4",
@@ -1267,11 +1267,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A1",
     "blocked": true,
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
+      "version": 3,
+      "updated_at": "2026-11-29T16:26:10Z",
+      "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "C7地面已通过；保留既有B9区域依赖与单一青灯守半人高视觉体量，最终三出口与外部道路在B9后复审；不提前确认远端连接。",
+    "review_note": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审；待实际成图。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1450,11 +1450,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A2",
     "blocked": true,
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
+      "version": 3,
+      "updated_at": "2026-11-29T16:26:10Z",
+      "summary": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审"
     },
-    "review_note": "C7地面已通过；保留既有B9区域依赖与单一青灯守半人高视觉体量，最终三出口与外部道路在B9后复审；不提前确认远端连接。",
+    "review_note": "B9正式区域通过后的全图接口与G04赤岩犀尺度复审；待实际成图。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1528,7 +1528,8 @@
     "name": "其余三片野区",
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
-    "blocked": true
+    "blocked": true,
+    "review_note": "三处地面、三处高位提示词已复审。原D4地图赤岩犀达到成人肩部以上，旧腰高描述废止；R10仅锁造型。其余小怪营地独立落位仍待证据，不提前通过G04。"
   },
   {
     "id": "MAP-G05",
