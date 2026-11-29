@@ -1078,11 +1078,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
     "blocked": false,
-    "review_note": "V6退回：完整红方参考导致近似换色复刻。V7拆分正式塔/晶体工艺裁切，新增蓝方局部拓扑，独立机位与地貌；上环承托、三路及最高层净地仍须验证。",
+    "review_note": "V7未通过：蓝方独立地貌、冰蓝矿晶、实景同源塔形及左右局部侧路成立；上环右侧几乎与中环相接，无清楚独立承重连接；仅两段核心主阶可清楚辨认，第三个水平平台未证实。V8仅针对核心装置和三级平台修正，保持开阔广场、左弯道、右缓坡和既定独立塔。六张正式参考保持；若使用本轮候选作为临时编辑底图，只改核心及阶台，不将失败候选归档为正式母图。",
     "prompt_revision": {
-      "version": 7,
-      "updated_at": "2026-11-29T17:57:45Z",
-      "summary": "V6退回：完整红方参考导致近似换色复刻。V7拆分正式塔/晶体工艺裁切，新增蓝方局部拓扑，独立机位与地貌；上环承托、三路及最高层净地仍须验证。"
+      "version": 8,
+      "updated_at": "2026-11-29T18:17:08Z",
+      "summary": "V7局部地貌成立，V8只修三道环分层净空及上环独立可见支点、三段阶梯与三个水平平台；保留蓝方独立布局。"
     }
   },
   {
@@ -1120,11 +1120,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "C9 V6退回复审：同方地面与入口证据优先，隔离异方整图构图；保留三环、独立塔位和实际净地核验。",
+    "review_note": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。",
     "prompt_revision": {
-      "version": 7,
-      "updated_at": "2026-11-29T17:57:45Z",
-      "summary": "C9 V6退回复审：同方地面与入口证据优先，隔离异方整图构图；保留三环、独立塔位和实际净地核验。"
+      "version": 8,
+      "updated_at": "2026-11-29T18:17:08Z",
+      "summary": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。"
     }
   },
   {
@@ -1166,11 +1166,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "C9 V6退回复审：同方地面与入口证据优先，隔离异方整图构图；保留三环、独立塔位和实际净地核验。",
+    "review_note": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。",
     "prompt_revision": {
-      "version": 7,
-      "updated_at": "2026-11-29T17:57:45Z",
-      "summary": "C9 V6退回复审：同方地面与入口证据优先，隔离异方整图构图；保留三环、独立塔位和实际净地核验。"
+      "version": 8,
+      "updated_at": "2026-11-29T18:17:08Z",
+      "summary": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。"
     }
   },
   {
@@ -1313,7 +1313,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C9 V6退回复审：总图必须同时使用最终验收的红蓝各自区域母图，按R01独立三路方位及塔位，不镜像、换色或将未通过候选写入总图；已有正文约束保留，基地完成后再核实。",
+    "review_note": "C9 V7退回复审：独立蓝方地貌成立但核心三层台与上环承托未验证。总图只能继承最终通过的本方高位结构和入口证据，不以远景遮蔽或改变模型消除冲突。既有正文保留，待基地正式区域图完成再复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1495,7 +1495,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C9 V6退回复审：总图必须同时使用最终验收的红蓝各自区域母图，按R01独立三路方位及塔位，不镜像、换色或将未通过候选写入总图；已有正文约束保留，基地完成后再核实。",
+    "review_note": "C9 V7退回复审：独立蓝方地貌成立但核心三层台与上环承托未验证。总图只能继承最终通过的本方高位结构和入口证据，不以远景遮蔽或改变模型消除冲突。既有正文保留，待基地正式区域图完成再复审。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
