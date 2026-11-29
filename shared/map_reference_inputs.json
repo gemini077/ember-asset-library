@@ -59,7 +59,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/D2",
     "blocked": false,
-    "review_note": "D2正式单体通过。左栏沉睡闭眼、左手低位持印；中栏觉醒睁眼、右空手前伸；右栏同一觉醒动作侧面。冠饰、石袍、古印和岩座连续。沉睡石像含冠约2.6个成人高度，按1.75米成人换算约4.55米，符合4.5–5.2米设计范围；画面比例为目测，非工程测量。原1672×941非生成式放大至2560×1440。G03-02仍需验证实景近战与走位，不阻塞正式单体归档。",
+    "review_note": "D2旧正式板保留造型与状态验收，原板人体约2.6倍的比例已废止。以1.75米正常成年人为标尺，穹主从坑底岩座接地点至冠顶的初始设计目标约16米（试验范围14–18米，约8–10个成人身高）；冠顶的实际世界标高必须高过资源坑周围完整成熟古树树冠最高处，树根所在岸面高差也计入对比。如果真实古树更高，以超越树冠为准重新校准穹主高度，不缩小树木或人物。具体米数待真人及完整树冠同框验证，不是测绘值。 后续正式场景以通过的G03-02实景尺度证据为准。",
     "path": "assets/scenes/yunyuan-D2-sky-lord.png",
     "url": "https://drive.google.com/file/d/118wi7q-Arz381BcbPNbjyJLtt8EqA2JG/view",
     "width": 2560,
@@ -68,15 +68,23 @@
     "hasOriginal": true,
     "scale_calibration": {
       "human_m": 1.75,
+      "original_map_height_m": 10.5,
       "total_height_range_m": [
-        4.5,
-        5.2
+        14,
+        18
       ],
-      "board_height_to_human_ratio_approx": 2.6,
-      "preferred_height_m": 4.55,
+      "preferred_height_m": 16,
+      "historical_board_height_to_human_ratio_approx": 2.6,
       "verification_asset": "G03-02",
-      "status": "单体设计尺度通过；真人实景同框仍按G03-02验收"
-    }
+      "status": "旧设定板仅造型通过，旧比例废止；新体量待真人与树冠同框验证",
+      "hard_constraint": "冠顶实际标高高过同区域完整成熟古树树冠；含岸面高差，不缩小树或人"
+    },
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:03:21Z",
+      "summary": "历史板仅锁造型；后续重制比例采用树冠级巨物尺度，实景由G03-02验证。"
+    },
+    "approval_scope": "造型、材质、沉睡/觉醒姿态通过；旧板比例不再有效，新体量由G03-02确认。"
   },
   {
     "id": "MAP-D3",
@@ -662,17 +670,28 @@
       },
       {
         "ref": "新D2",
-        "usage": "必须：已验收的同一中立资源实体形态。"
+        "usage": "仅锁同一穹主的造型、材质与姿态，不继承旧板人体比例。"
       },
       {
         "ref": "G01-02 共用材质与动作尺度",
         "usage": "G01-02正式样段，只锁白石、旧铜、古木、高草/低草、墙坡与真人尺度及光照质感；不继承布局、机位或体模。",
         "evidence_task": "G01-02"
+      },
+      {
+        "ref": "G03-02",
+        "usage": "必须：通过的真人、完整古树树冠与穹主实景尺度，锁实际体量、岩基和环带；不复制演员或机位。",
+        "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C5",
-    "blocked": true
+    "blocked": true,
+    "review_note": "待G03通过后继承真实体量，不按旧D2比例生产。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:03:21Z",
+      "summary": "继承G03-02通过的树冠级巨物真实体量，废止旧4.5–5.2米设计。"
+    }
   },
   {
     "id": "MAP-B6",
@@ -697,7 +716,7 @@
       },
       {
         "ref": "新D2",
-        "usage": "必须：已验收的同一中立资源实体形态。"
+        "usage": "仅锁同一穹主的造型、材质与姿态，不继承旧板人体比例。"
       },
       {
         "ref": "R01",
@@ -707,11 +726,22 @@
         "ref": "G01-02 共用材质与动作尺度",
         "usage": "G01-02正式样段，只锁白石、旧铜、古木、高草/低草、墙坡与真人尺度及光照质感；不继承布局、机位或体模。",
         "evidence_task": "G01-02"
+      },
+      {
+        "ref": "G03-02",
+        "usage": "必须：通过的真人、完整古树树冠与穹主实景尺度，锁实际体量、岩基和环带；不复制演员或机位。",
+        "evidence_task": "G03-02"
       }
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B6",
-    "blocked": true
+    "blocked": true,
+    "review_note": "待G03通过后继承真实体量，不按旧D2比例生产。",
+    "prompt_revision": {
+      "version": 2,
+      "updated_at": "2026-11-29T11:03:21Z",
+      "summary": "继承G03-02通过的树冠级巨物真实体量，废止旧4.5–5.2米设计。"
+    }
   },
   {
     "id": "MAP-B7",
@@ -1312,9 +1342,9 @@
     "label": "G03",
     "name": "上半穹主坑地面",
     "status": "待确认",
-    "workbench_path": "studio/concept/#assets/yunyuan/G01",
+    "workbench_path": "studio/concept/#assets/yunyuan/G03",
     "blocked": true,
-    "review_note": "G03-01 V2地面母图通过；G03-02与G03-03前置已具备，G03总验收仍待真人测试。"
+    "review_note": "G03-01地面母图已通过；G03-02巨物尺度重新校验，G03总验收仍锁定。"
   },
   {
     "id": "MAP-G04",
