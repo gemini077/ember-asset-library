@@ -886,7 +886,7 @@
   {
     "id": "MAP-C7",
     "label": "C7",
-    "status": "待制作",
+    "status": "已通过",
     "name": "蓝方上半野区·真人青灯守营地",
     "production_order": 21,
     "dependency": "D4通过，R01核对蓝上野区方位，先做林苑地面。",
@@ -926,31 +926,36 @@
       "updated_at": "2026-11-29T15:25:40Z",
       "summary": "G05-04通过后复审：六图职责独立，明确前景林道计入三个出口，青灯守以0.875米及同深度建筑为尺度，禁止复制河口草墙、虚构捷径或扩大灯体。"
     },
-    "review_note": "G05-04通过后复审：六图职责独立，明确前景林道计入三个出口，青灯守以0.875米及同深度建筑为尺度，禁止复制河口草墙、虚构捷径或扩大灯体。",
-    "approved": false,
-    "hasOriginal": false,
+    "review_note": "C7 V5视觉通过：D4青灯守提环、铜罩、底座及局部微光成立，半人高为设计目标，非实测；前景回中路林道、左后古树旁野区深处小路、右后下坡河口方向为三个独立局部出口；左前草口属藏身区而非第四主通路。真实可站战斗硬地及墙草关系成立。右后坡脚与低位河床、左后道路最终走向留待B9及总图核对。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
     "release_requires": [
       "D4",
       "G01",
       "B8",
       "G05-04"
-    ]
+    ],
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C7-green-lantern-camp.png",
+      "url": "https://drive.google.com/file/d/1sCUAUgRcqpvKvCu-jUwE3OmGMi5BRJXi/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "b3e07ecbc23ecb51f8e13a9424a2200c2849ddcb0bc1dc7f2b195304c58432ac"
+    },
+    "approval_scope": "营地地面、三处局部出口、草口与青灯守视觉体量；区域远端连接待B9"
   },
   {
     "id": "MAP-B9",
     "label": "B9",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "蓝方上半野区·青灯守林苑",
     "production_order": 22,
     "dependency": "C7/D4通过且林苑三出口和相邻路径全部确认。",
     "reference_order": [
       {
         "ref": "新C7",
-        "usage": "必须：营地地面、三出口、树根、草墙。"
-      },
-      {
-        "ref": "新D4",
-        "usage": "仅锁青灯守单体造型及材质，不采用集合板展示比例；总高0.875米。"
+        "usage": "唯一营地几何与青灯守实体视觉母图：锁灯的造型、位置、大小、三出口、两棵树、墙草及原光向。"
       },
       {
         "ref": "R01",
@@ -973,13 +978,13 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B9",
-    "blocked": true,
+    "blocked": false,
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T15:25:40Z",
-      "summary": "G05-04通过后复审：前景来路计入三出口，继承C7地面几何及半人高青灯守；河口仅真实视锥可见时出现，不复制草墙或新增路径。"
+      "version": 6,
+      "updated_at": "2026-11-29T16:10:13Z",
+      "summary": "C7通过后复审：锁定地面实图两棵古树、左前草口、左后野路和右后河向坡道；五图分工，去除多物种D4重复参考；高位保持青灯守原落位与半人高视觉体量。"
     },
-    "review_note": "G05-04通过后复审：前景来路计入三出口，继承C7地面几何及半人高青灯守；河口仅真实视锥可见时出现，不复制草墙或新增路径。",
+    "review_note": "C7通过后复审：锁定地面实图两棵古树、左前草口、左后野路和右后河向坡道；五图分工，去除多物种D4重复参考；高位保持青灯守原落位与半人高视觉体量。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1266,7 +1271,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "G05-04局部左岸绕墙接口通过；整体远端路线待总图地形与拓扑核验。保留最终区域母图及资源时态依赖，待C7/B9通过后复审。",
+    "review_note": "C7地面已通过；保留既有B9区域依赖与单一青灯守半人高视觉体量，最终三出口与外部道路在B9后复审；不提前确认远端连接。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1449,7 +1454,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "G05-04局部左岸绕墙接口通过；整体远端路线待总图地形与拓扑核验。保留最终区域母图及资源时态依赖，待C7/B9通过后复审。",
+    "review_note": "C7地面已通过；保留既有B9区域依赖与单一青灯守半人高视觉体量，最终三出口与外部道路在B9后复审；不提前确认远端连接。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1532,7 +1537,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "B8区域及G05-04左岸局部补证已通过；蓝上林苑三出口、两座基地接口及十八塔总复核仍待完成。"
+    "review_note": "C7营地地面通过，B9区域连接待制作；基地接口与十八塔总复核仍未完成。"
   },
   {
     "id": "MAP-G06",
