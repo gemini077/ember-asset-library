@@ -775,7 +775,7 @@
   {
     "id": "MAP-B7",
     "label": "B7",
-    "status": "待制作",
+    "status": "已通过",
     "name": "上半同一圆坑·石卫早期刷新",
     "production_order": 19,
     "dependency": "B6/D3通过后，同机位仅切换到石卫时态。",
@@ -807,12 +807,26 @@
       "updated_at": "2026-11-29T12:49:53Z",
       "summary": "B6正式区域图通过后复审：原图唯一编辑底图，明确保留厚挡墙、三个独立入口、坑外右侧路及古树遮挡路径；先移除穹主及专属投影再恢复固定低岩基，石卫按G03-03视觉体量插入，禁止整图重绘。"
     },
-    "review_note": "B6正式区域图通过后复审：原图唯一编辑底图，明确保留厚挡墙、三个独立入口、坑外右侧路及古树遮挡路径；先移除穹主及专属投影再恢复固定低岩基，石卫按G03-03视觉体量插入，禁止整图重绘。"
+    "review_note": "B7 V5视觉验收通过：与B6同机位、原圆坑厚墙、三入口、外侧路、古树草墙及云河视觉连续；穹主与专属投影移除，原天然低岩基及石板恢复，一具D3石卫在岩基前侧偏右硬地独立接地，背碑、原腰垂布与石体造型可辨，保持与穹主等级差异。非目标区域非逐像素一致；石卫精确米数未测。左树后道路连接留待全图交叉校验。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-B7-stone-guardian-pit.png",
+      "url": "https://drive.google.com/file/d/1gQFqVeEZDqtsXbjPGBbTJThYoxkYyUxS/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "71645946764a3773f4b34147a45a75aca217092c424522936c6a84e18fbf6265"
+    },
+    "path": "assets/scenes/yunyuan-B7-stone-guardian-pit.png",
+    "url": "https://drive.google.com/file/d/1gQFqVeEZDqtsXbjPGBbTJThYoxkYyUxS/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440
   },
   {
     "id": "MAP-B8",
     "label": "B8",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "上半云河口·高草与视野地形",
     "production_order": 20,
     "dependency": "C6/C1/C2及B1已通过；上半河口草墙细节已确认。",
@@ -830,6 +844,10 @@
         "usage": "补足真人尺度。"
       },
       {
+        "ref": "新C2",
+        "usage": "中路坡面、石柱、草口及真人低机位尺度的补充；不复制机位，不延伸未知路径。"
+      },
+      {
         "ref": "R01",
         "usage": "仅锁非镜像拓扑、方位、既定通路及塔位；不继承草图造型或摄影风格。"
       },
@@ -841,13 +859,15 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B8",
-    "blocked": true,
+    "blocked": false,
     "prompt_revision": {
-      "version": 2,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "补足C6左岸草阵高差和真实进出路线校验，保留右独立野口与原河槽"
+      "version": 3,
+      "updated_at": "2026-11-29T13:02:26Z",
+      "summary": "B7完成后复审：增加C2坡脚证据，区分中路与河段两组草地、锁连续实心河槽及真实坡脚；未知左草口不凭空开路，B8成图后核验。"
     },
-    "review_note": "B6区域图复审：近侧云河延伸方向、右岸侧路及圆坑接口可供区域连接核对；B8聚焦中路上河口和C6左岸草入口，不能复制B6资源或把右岸侧路画进中路；待B7完成后按G05 B8区域证据及实际视锥复核参考图。现有提示词已明确该任务边界，暂不重复改写。"
+    "review_note": "B7完成后复审：增加C2坡脚证据，区分中路与河段两组草地、锁连续实心河槽及真实坡脚；未知左草口不凭空开路，B8成图后核验。",
+    "approved": false,
+    "hasOriginal": false
   },
   {
     "id": "MAP-C7",
@@ -1198,7 +1218,9 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "B6正式区域母图已通过，继承沉睡穹主、三独立入口及固定岩基；左侧古树后的道路至上路/野区仍有遮挡，最终总图须按原拓扑与其余区域证据核验，不由遮挡处凭空新增路线。现有提示词已绑定B6和G03-02；待全图前置齐全后再复审。"
+    "review_note": "B6/B7同机位两种资源时态已验收。全图使用B6沉睡穹主状态，不同时放入B7石卫；左古树后道路及B8草口真实连接在对应图验收后再复审，不提前确认。现有正文已包含时态隔离及巨物体量约束，保留版本。",
+    "approved": false,
+    "hasOriginal": false
   },
   {
     "id": "MAP-A2",
@@ -1345,7 +1367,9 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "B6正式区域母图已通过，继承沉睡穹主、三独立入口及固定岩基；左侧古树后的道路至上路/野区仍有遮挡，最终总图须按原拓扑与其余区域证据核验，不由遮挡处凭空新增路线。现有提示词已绑定B6和G03-02；待全图前置齐全后再复审。"
+    "review_note": "B6/B7同机位两种资源时态已验收。全图使用B6沉睡穹主状态，不同时放入B7石卫；左古树后道路及B8草口真实连接在对应图验收后再复审，不提前确认。现有正文已包含时态隔离及巨物体量约束，保留版本。",
+    "approved": false,
+    "hasOriginal": false
   },
   {
     "id": "MAP-R01",
@@ -1422,7 +1446,8 @@
     "name": "十八塔与所有路线接口",
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
-    "blocked": true
+    "blocked": true,
+    "review_note": "B7补充圆坑资源时态证据；B8地面前置放行，左草口实际连接仍待区域高位图；G05总验收未完成。"
   },
   {
     "id": "MAP-G06",

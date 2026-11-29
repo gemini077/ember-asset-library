@@ -326,5 +326,9 @@
   "assets/scenes/yunyuan-B6-sky-lord-pit-active.png": {
     "filename": "e79e7f643b09169fbd83d721e7e60cc487a6032b.webp",
     "source_sha": "e79e7f643b09169fbd83d721e7e60cc487a6032b"
+  },
+  "assets/scenes/yunyuan-B7-stone-guardian-pit.png": {
+    "filename": "c98dbce4a0708faf4fcb142023a637647087c376.webp",
+    "source_sha": "c98dbce4a0708faf4fcb142023a637647087c376"
   }
 }
