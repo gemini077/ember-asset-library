@@ -1007,7 +1007,7 @@
   {
     "id": "MAP-C8",
     "label": "C8",
-    "status": "待制作",
+    "status": "已通过",
     "name": "红方基地·真人水晶台冲塔机位",
     "production_order": 23,
     "dependency": "塔体已确认；先做红方基地地面，三级台、晶体和三铜环定型。",
@@ -1033,17 +1033,18 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C8",
     "blocked": false,
-    "review_note": "V4未归档：补入C1正式实景鸣霄磬参考，R11仅补造型细节；锁实景形象、红微光、独立塔位与新尺度，不继承旧塔高。",
+    "review_note": "C8 V5局部视觉通过：鸣霄磬建筑级体量、实景同源造型、独立塔基及红方微光成立，三道可辨铜环、三级平台主阶及前景冲塔硬地成立。上环背面完整承托、顶层完整攻击环带及其净宽、三路画外接口待后续高位或地面补证；7–8米塔高与3米净宽仍为设计目标非测绘值。新旗帜纹样不锁定为正式阵营标志。1672×941非生成式适配2560×1440。",
     "prompt_revision": {
       "version": 5,
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "V4未归档：补入C1正式实景鸣霄磬参考，R11仅补造型细节；锁实景形象、红微光、独立塔位与新尺度，不继承旧塔高。"
-    }
+    },
+    "approval_scope": "局部地面美术、鸣霄磬视觉造型与体量、三级台及三环可见结构；上环背面承托和最高层攻击净地待补证"
   },
   {
     "id": "MAP-C9",
     "label": "C9",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "蓝方基地·真人水晶台冲塔机位",
     "production_order": 24,
     "dependency": "C8确认同文明工艺后制作独立蓝方地面，不镜像。",
@@ -1068,12 +1069,12 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
-    "blocked": true,
-    "review_note": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。",
+    "blocked": false,
+    "review_note": "C8 V5局部通过后复审：绑定正式红方塔体和三环可见工艺，蓝方同源尺度、仅冷蓝微光、非镜像地形；上环承托和顶层净地仍待验证。",
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T17:28:47Z",
-      "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
+      "version": 6,
+      "updated_at": "2026-11-29T17:37:36Z",
+      "summary": "C8 V5局部通过后复审：绑定正式红方塔体和三环可见工艺，蓝方同源尺度、仅冷蓝微光、非镜像地形；上环承托和顶层净地仍待验证。"
     }
   },
   {
@@ -1111,11 +1112,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。",
+    "review_note": "C8正式地面图通过后的区域复审：顶层净地、三环承托、塔基和三路实际接口逐项核对；不可把遮挡当通过。",
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T17:28:47Z",
-      "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
+      "version": 6,
+      "updated_at": "2026-11-29T17:37:36Z",
+      "summary": "C8正式地面图通过后的区域复审：顶层净地、三环承托、塔基和三路实际接口逐项核对；不可把遮挡当通过。"
     }
   },
   {
@@ -1157,11 +1158,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。",
+    "review_note": "C8正式地面图通过后的区域复审：顶层净地、三环承托、塔基和三路实际接口逐项核对；不可把遮挡当通过。",
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T17:28:47Z",
-      "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
+      "version": 6,
+      "updated_at": "2026-11-29T17:37:36Z",
+      "summary": "C8正式地面图通过后的区域复审：顶层净地、三环承托、塔基和三路实际接口逐项核对；不可把遮挡当通过。"
     }
   },
   {
@@ -1304,7 +1305,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。",
+    "review_note": "C8 V5局部实景通过后复审：总图仅继承经高位和补图确认的基地实体、实际入口及塔位；三环背面、最高台净地与五张旧道路塔体专项核验未完成，不提前放行。现有正文保留。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1486,7 +1487,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。",
+    "review_note": "C8 V5局部实景通过后复审：总图仅继承经高位和补图确认的基地实体、实际入口及塔位；三环背面、最高台净地与五张旧道路塔体专项核验未完成，不提前放行。现有正文保留。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1571,7 +1572,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "基地C8退回，统一鸣霄磬尺度试验，五张旧道路资产的塔体待专项复审。G05总验收保持未通过，地形通过记录保留。"
+    "review_note": "C8 V5局部实景通过，红方上环背面承托、最高层完整净地及未见入口仍待补证；旧道路塔体专项复核与G05总验收未完成。"
   },
   {
     "id": "MAP-G06",
