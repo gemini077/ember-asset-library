@@ -655,7 +655,7 @@
   {
     "id": "MAP-C5",
     "label": "C5",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "上半穹主坑·真人影视高位全景",
     "production_order": 17,
     "dependency": "D2、C6及上半穹主坑地面补齐卡G03通过后，才抬高摄影机。",
@@ -686,12 +686,12 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C5",
-    "blocked": true,
-    "review_note": "后续生产复审：去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡。待实际成图验收，不提前通过。",
+    "blocked": false,
+    "review_note": "G03完成后复审：明确五图优先级、25–35°电影高位与55°区域航拍区分，锁沉睡造型和G03-02树冠级体量，禁止重造三入口与环带。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡"
+      "version": 4,
+      "updated_at": "2026-11-29T12:10:37Z",
+      "summary": "G03完成后复审：明确五图优先级、25–35°电影高位与55°区域航拍区分，锁沉睡造型和G03-02树冠级体量，禁止重造三入口与环带。"
     }
   },
   {
@@ -737,7 +737,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B6",
     "blocked": true,
-    "review_note": "后续生产复审：去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡。待实际成图验收，不提前通过。",
+    "review_note": "复审：55°高位与C5电影高位明确区分；继承C5通过的沉睡姿态、G03-02视觉体量、原三入口及岩基；C5成图后再核区域接口，G05 B6门槛保持锁定。",
     "prompt_revision": {
       "version": 3,
       "updated_at": "2026-11-29T11:49:59Z",
@@ -775,11 +775,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/B7",
     "blocked": true,
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T11:58:15Z",
-      "summary": "继承G03-03正确身体比例，刷新待战姿态而非合影；保持攻城实体与低位拳头，禁止背碑代替身高"
+      "version": 4,
+      "updated_at": "2026-11-29T12:10:37Z",
+      "summary": "G03-03 V3正式证据已通过：锁视觉体量与站位，4.4米仍为设计目标，B6通过后再校验同机位状态。"
     },
-    "review_note": "同步G03-03 V3复审：B7保留原同机位局部编辑及资源时态，待G03-03正式验收后才能锁体量、脚下位置与动作空间；不提前放行。"
+    "review_note": "G03-03 V3正式证据已通过：锁视觉体量与站位，4.4米仍为设计目标，B6通过后再校验同机位状态。"
   },
   {
     "id": "MAP-B8",
@@ -1374,10 +1374,11 @@
     "id": "MAP-G03",
     "label": "G03",
     "name": "上半穹主坑地面",
-    "status": "待确认",
+    "status": "已通过",
     "workbench_path": "studio/concept/#assets/yunyuan/G03",
-    "blocked": true,
-    "review_note": "G03-01/02已通过，G03-03 V2退回，V3重新验证石卫身体比例、待战重心、攻击可达与绕行；G03总门槛保持未通过。"
+    "blocked": false,
+    "review_note": "三张地面证据均视觉验收通过：G03-01固定圆坑及入口、G03-02树冠级穹主、G03-03石卫负重及近战。精确米数与动态轨迹非本轮静态证据；C5/B6继续核验实际高位地形及外围接口，B6区域门槛不提前通过。",
+    "approved": true
   },
   {
     "id": "MAP-G04",
