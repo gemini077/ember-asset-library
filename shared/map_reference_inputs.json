@@ -655,7 +655,7 @@
   {
     "id": "MAP-C5",
     "label": "C5",
-    "status": "待制作",
+    "status": "已通过",
     "name": "上半穹主坑·真人影视高位全景",
     "production_order": 17,
     "dependency": "D2、C6及上半穹主坑地面补齐卡G03通过后，才抬高摄影机。",
@@ -687,17 +687,31 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C5",
     "blocked": false,
-    "review_note": "G03完成后复审：明确五图优先级、25–35°电影高位与55°区域航拍区分，锁沉睡造型和G03-02树冠级体量，禁止重造三入口与环带。",
+    "review_note": "C5 V4视觉验收通过：沉睡闭眼、左手古印、右手低垂、冠顶高过原古树可见树冠，固定岩基与石袍融合；前方河口与左右石阶开口、两处草阵、外圈硬地可辨。属于局部电影高位镜头，不将真实相机角度或巨物米数视为照片实测；冠顶接近上缘，云河只露末段，外围接口和完整树冠关系由B6扩大范围复核。1672×941非生成式适配2560×1440。",
     "prompt_revision": {
       "version": 4,
       "updated_at": "2026-11-29T12:10:37Z",
       "summary": "G03完成后复审：明确五图优先级、25–35°电影高位与55°区域航拍区分，锁沉睡造型和G03-02树冠级体量，禁止重造三入口与环带。"
+    },
+    "approved": true,
+    "hasOriginal": true,
+    "path": "assets/scenes/yunyuan-C5-sky-lord-pit-high-angle.png",
+    "url": "https://drive.google.com/file/d/1ipvSGyKhOUwzZ89ldeiX_dyUNbbRqawn/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C5-sky-lord-pit-high-angle.png",
+      "url": "https://drive.google.com/file/d/1ipvSGyKhOUwzZ89ldeiX_dyUNbbRqawn/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "16d0bd595d3cc395af577fbabde4421dda18a4b34db4680061f67fee09015056"
     }
   },
   {
     "id": "MAP-B6",
     "label": "B6",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "上半穹主坑·穹主刷新状态",
     "production_order": 18,
     "dependency": "C5/C6、G03及D2通过，才生成区域高位穹主状态。",
@@ -736,12 +750,12 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B6",
-    "blocked": true,
-    "review_note": "复审：55°高位与C5电影高位明确区分；继承C5通过的沉睡姿态、G03-02视觉体量、原三入口及岩基；C5成图后再核区域接口，G05 B6门槛保持锁定。",
+    "blocked": false,
+    "review_note": "C5通过后复审：真正55°区域级扩大取景，完整纳入圆坑与外围河段、两条通路；锁C5沉睡姿态及G03-02视觉体量，禁止缩小主体或重造几何。",
     "prompt_revision": {
-      "version": 3,
-      "updated_at": "2026-11-29T11:49:59Z",
-      "summary": "去除旧D2人体比例板，绑定G03-02巨物证据与R09沉睡造型；修正机位、入口地形、资源状态和遮挡"
+      "version": 4,
+      "updated_at": "2026-11-29T12:38:28Z",
+      "summary": "C5通过后复审：真正55°区域级扩大取景，完整纳入圆坑与外围河段、两条通路；锁C5沉睡姿态及G03-02视觉体量，禁止缩小主体或重造几何。"
     }
   },
   {
@@ -779,7 +793,7 @@
       "updated_at": "2026-11-29T12:10:37Z",
       "summary": "G03-03 V3正式证据已通过：锁视觉体量与站位，4.4米仍为设计目标，B6通过后再校验同机位状态。"
     },
-    "review_note": "G03-03 V3正式证据已通过：锁视觉体量与站位，4.4米仍为设计目标，B6通过后再校验同机位状态。"
+    "review_note": "C5通过后复审：B7现有V4已明确依赖B6同机位、G03-01空场恢复和G03-03石卫尺度，当前不改正文；待B6成图核对外围地貌及被遮挡区域恢复，保持锁定。"
   },
   {
     "id": "MAP-B8",
@@ -1170,7 +1184,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。"
+    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。 C5正式沉睡图已通过；最终全图须继承B6实际区域几何，待B6及全图前置完成再次复审。"
   },
   {
     "id": "MAP-A2",
@@ -1317,7 +1331,7 @@
       "updated_at": "2026-11-29T11:49:59Z",
       "summary": "全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度"
     },
-    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。"
+    "review_note": "后续生产复审：全图只绑定当前资源时态，移除空池/石卫及旧D2比例板，继承B6与G03-02巨物视觉尺度。待实际成图验收，不提前通过。 C5正式沉睡图已通过；最终全图须继承B6实际区域几何，待B6及全图前置完成再次复审。"
   },
   {
     "id": "MAP-R01",
