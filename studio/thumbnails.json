@@ -294,5 +294,9 @@
   "assets/scenes/yunyuan-C4-whale-pool-high-angle.png": {
     "filename": "ebb1d1474619eabb2f844294272c597f9ce5b979.webp",
     "source_sha": "ebb1d1474619eabb2f844294272c597f9ce5b979"
+  },
+  "assets/scenes/yunyuan-B4-whale-pool-active.png": {
+    "filename": "5e02a03efce832209ba3a67136d608784a70d8f5.webp",
+    "source_sha": "5e02a03efce832209ba3a67136d608784a70d8f5"
   }
 }
