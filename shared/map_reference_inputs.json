@@ -595,7 +595,7 @@
   {
     "id": "MAP-C6",
     "label": "C6",
-    "status": "待制作",
+    "status": "已通过",
     "name": "上半云河·真人35mm向穹主的纵深镜头",
     "production_order": 16,
     "dependency": "C1/C2及上半河口边界确认后，先锁上半云河真人纵深。",
@@ -621,12 +621,26 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C6",
     "blocked": false,
-    "review_note": "C6首轮未通过：主体成为横贯多段台阶的登山步道、云气零散、远处高山遗迹偏离河槽。保留左密草、右独立野口、真人视角及石木铜材质；重写连续低位河床、纵向云带、侧岸入口和近乎水平的战斗通路约束，禁止横跨河槽的台阶。仍待制作，未验收。",
+    "review_note": "C6 V2正式图通过：低位连续近水平白石河槽、远中近纵向流云、左侧高密草阵与右岸独立坡道、两岸实际高差及远端弯道均可辨。左侧草阵口下方岩岸高差，完整进出路线待B8区域高位核对；穹主坑实际接口待G03-01地面图核对。1672×941非生成式适配2560×1440。",
     "prompt_revision": {
       "version": 2,
       "updated_at": "2026-11-29T08:24:03Z",
       "summary": "C6首轮未通过；强化连续低位河槽、纵向云带、禁止横贯河床台阶。",
       "source_commit": "428286830826ef8a35b47bcbab6a228ae6a6e824"
+    },
+    "approved": true,
+    "hasOriginal": true,
+    "path": "assets/scenes/yunyuan-C6-upper-river-depth.png",
+    "url": "https://drive.google.com/file/d/1pP3-zQdEfUq-OCSPnd7RnSSshze0mJIf/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-C6-upper-river-depth.png",
+      "url": "https://drive.google.com/file/d/1pP3-zQdEfUq-OCSPnd7RnSSshze0mJIf/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "bed91e835c563996842d0887a5c713bb6d74fc63d9bccc15d8876a990bb8790e"
     }
   },
   {
@@ -1299,7 +1313,8 @@
     "name": "上半穹主坑地面",
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
-    "blocked": true
+    "blocked": true,
+    "review_note": "C6上半云河正式图已通过；G03-01空场地面可制作，随后分别验证穹主及石卫真人攻击高度，G03总验收仍待确认。"
   },
   {
     "id": "MAP-G04",
