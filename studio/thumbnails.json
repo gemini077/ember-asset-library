@@ -322,5 +322,9 @@
   "assets/scenes/yunyuan-C5-sky-lord-pit-high-angle.png": {
     "filename": "c17d1156b604db62219bfe65dc3451cb377a005c.webp",
     "source_sha": "c17d1156b604db62219bfe65dc3451cb377a005c"
+  },
+  "assets/scenes/yunyuan-B6-sky-lord-pit-active.png": {
+    "filename": "e79e7f643b09169fbd83d721e7e60cc487a6032b.webp",
+    "source_sha": "e79e7f643b09169fbd83d721e7e60cc487a6032b"
   }
 }
