@@ -1139,7 +1139,7 @@
   {
     "id": "MAP-B11",
     "label": "B11",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "红方基地·朱砂矿晶三级核心台",
     "production_order": 26,
     "dependency": "C8、B10及G05-03通过；高位核验红方三路与顶层实际结构。",
@@ -1158,7 +1158,7 @@
       },
       {
         "ref": "G05-03 南向下路补图",
-        "usage": "必须：通过的本方南向下路外侧反打，锁可见来路、墙端接点及广场，不证明其余边路远端。",
+        "usage": "必须：正式红方外侧入口反打，锁连续石板来路、两侧厚墙端及铜包方柱、墙缺口和原广场；不锁未经验证的全局方位或其他远端。",
         "evidence_task": "G05-03",
         "conditional_evidence": true
       },
@@ -1170,12 +1170,12 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
-    "blocked": true,
-    "review_note": "B10通过后重写红方高位，锁C8及本方南向入口，删除蓝方环架及地貌干扰，保留顶层承托、东南接口和塔尺度复核。",
+    "blocked": false,
+    "review_note": "G05-03 V8通过后锁本方真实墙端、石柱、平接广场及外侧石板路；高位验证南向接口方位、西向远端、独立塔位与顶层承托和绕行。",
     "prompt_revision": {
-      "version": 9,
-      "updated_at": "2026-11-29T19:07:09Z",
-      "summary": "B10通过后重写红方高位，锁C8及本方南向入口，删除蓝方环架及地貌干扰，保留顶层承托、东南接口和塔尺度复核。"
+      "version": 10,
+      "updated_at": "2026-11-29T19:14:50Z",
+      "summary": "G05-03 V8通过后锁本方真实墙端、石柱、平接广场及外侧石板路；高位验证南向接口方位、西向远端、独立塔位与顶层承托和绕行。"
     },
     "approved": false,
     "hasOriginal": false,
@@ -1326,7 +1326,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "B10区域母图通过，蓝方东向远端与背侧结构仍待补证；红方入口及区域高位尚未完成。总图只能继承各方已通过实体和真实地形；G04、G05、G06及旧道路塔尺度专项未通过前不得放行。",
+    "review_note": "红蓝地面入口局部证据已通过，B11 V10待区域验收；B10东向远端及顶层背侧仍待核验。总图不以远景遮蔽结构或假定三路全通，须完成G04/G05/G06与旧道路防御塔尺度专项。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1508,7 +1508,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "B10区域母图通过，蓝方东向远端与背侧结构仍待补证；红方入口及区域高位尚未完成。总图只能继承各方已通过实体和真实地形；G04、G05、G06及旧道路塔尺度专项未通过前不得放行。",
+    "review_note": "红蓝地面入口局部证据已通过，B11 V10待区域验收；B10东向远端及顶层背侧仍待核验。总图不以远景遮蔽结构或假定三路全通，须完成G04/G05/G06与旧道路防御塔尺度专项。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1593,7 +1593,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "B10区域母图通过；蓝方东向远端和背侧承托、红方入口及高位、五张旧道路塔体尺度专项仍待核验。G05总验收未通过。"
+    "review_note": "红蓝入口地面补证通过，B11待制作。两方远端接口、顶层完整攻击环带和背侧环承托、旧道路防御塔尺度专项仍待核验；G05总验收保持锁定。"
   },
   {
     "id": "MAP-G06",
