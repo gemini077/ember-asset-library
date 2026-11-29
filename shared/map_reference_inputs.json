@@ -1089,7 +1089,7 @@
   {
     "id": "MAP-B10",
     "label": "B10",
-    "status": "待制作",
+    "status": "已通过",
     "name": "蓝方基地·冰蓝矿晶三级核心台",
     "production_order": 25,
     "dependency": "C9与G05-02地面通过；B10高位核验三路实际连接和顶层结构。",
@@ -1121,12 +1121,20 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": false,
-    "review_note": "G05-02 V9通过后重写高位：两张本方正式实景锁北向宽坡及三级核心台，核对东向远端、真实塔位和顶层环带；去除重复与旧候选措辞。",
+    "review_note": "B10 V11区域画面通过：C9与G05-02的主要地标、三段主阶、三级实台、北向宽坡、左侧弯道、蓝晶三环及可见长承重肋成立。东向弯道远端完整接续、最高层背侧净地及承托、塔体实际世界尺度仍须复核。局部台面轮廓与坡脚标高需在总图拼接时核对，不推断精确测绘。1672×941非生成式适配2560×1440。",
     "prompt_revision": {
       "version": 11,
       "updated_at": "2026-11-29T18:58:53Z",
       "summary": "G05-02 V9通过后重写高位：两张本方正式实景锁北向宽坡及三级核心台，核对东向远端、真实塔位和顶层环带；去除重复与旧候选措辞。"
-    }
+    },
+    "approved": true,
+    "hasOriginal": true,
+    "release_requires": [
+      "C9",
+      "G01",
+      "G05-02"
+    ],
+    "approval_scope": "区域高位视觉、已见道路与平台；非三路及十八塔总验收"
   },
   {
     "id": "MAP-B11",
@@ -1134,15 +1142,11 @@
     "status": "待制作／按依赖验收",
     "name": "红方基地·朱砂矿晶三级核心台",
     "production_order": 26,
-    "dependency": "C8、B10通过；红方三个入口和基地台阶补齐后。",
+    "dependency": "C8、B10及G05-03通过；高位核验红方三路与顶层实际结构。",
     "reference_order": [
       {
         "ref": "新C8",
         "usage": "同一红方地点正式地面母图，锁原真实地标、塔位、平台、核心和已见结构；不推定未见背面承托。"
-      },
-      {
-        "ref": "R13",
-        "usage": "本方正式C8核心局部，仅核对三环可见工艺；不复制异方基地布局，未见支点待核实。"
       },
       {
         "ref": "R01",
@@ -1153,8 +1157,8 @@
         "usage": "必须：G01-01正面单体裁切，锁残石架、三承重链、折磬及塔基造型，不继承旧人体标尺或裁切比例；阵营色按正文。"
       },
       {
-        "ref": "补齐基地三路入口",
-        "usage": "必须：红方画外尚未确认的入口及守塔位置。",
+        "ref": "G05-03 南向下路补图",
+        "usage": "必须：通过的本方南向下路外侧反打，锁可见来路、墙端接点及广场，不证明其余边路远端。",
         "evidence_task": "G05-03",
         "conditional_evidence": true
       },
@@ -1167,12 +1171,20 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "蓝方北向局部补证已通过；B10 V11待核东向远端、核心背面承托及塔位。红方入口按本方外侧反打V7制作，不继承蓝方地形。全图仍须十八塔尺度专项及所有区域接口验收。",
+    "review_note": "B10通过后重写红方高位，锁C8及本方南向入口，删除蓝方环架及地貌干扰，保留顶层承托、东南接口和塔尺度复核。",
     "prompt_revision": {
-      "version": 8,
-      "updated_at": "2026-11-29T18:17:08Z",
-      "summary": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。"
-    }
+      "version": 9,
+      "updated_at": "2026-11-29T19:07:09Z",
+      "summary": "B10通过后重写红方高位，锁C8及本方南向入口，删除蓝方环架及地貌干扰，保留顶层承托、东南接口和塔尺度复核。"
+    },
+    "approved": false,
+    "hasOriginal": false,
+    "release_requires": [
+      "C8",
+      "B10",
+      "G01",
+      "G05-03"
+    ]
   },
   {
     "id": "MAP-A1",
@@ -1314,7 +1326,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "蓝方北向局部补证已通过；B10 V11待核东向远端、核心背面承托及塔位。红方入口按本方外侧反打V7制作，不继承蓝方地形。全图仍须十八塔尺度专项及所有区域接口验收。",
+    "review_note": "B10区域母图通过，蓝方东向远端与背侧结构仍待补证；红方入口及区域高位尚未完成。总图只能继承各方已通过实体和真实地形；G04、G05、G06及旧道路塔尺度专项未通过前不得放行。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1496,7 +1508,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "蓝方北向局部补证已通过；B10 V11待核东向远端、核心背面承托及塔位。红方入口按本方外侧反打V7制作，不继承蓝方地形。全图仍须十八塔尺度专项及所有区域接口验收。",
+    "review_note": "B10区域母图通过，蓝方东向远端与背侧结构仍待补证；红方入口及区域高位尚未完成。总图只能继承各方已通过实体和真实地形；G04、G05、G06及旧道路塔尺度专项未通过前不得放行。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1581,7 +1593,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G05",
     "blocked": true,
-    "review_note": "蓝方北向接口补证通过，B10高位待制作；红方入口、两方顶层结构、东向远端和旧道路塔尺度专项核验仍未完成。G05总验收保持锁定。"
+    "review_note": "B10区域母图通过；蓝方东向远端和背侧承托、红方入口及高位、五张旧道路塔体尺度专项仍待核验。G05总验收未通过。"
   },
   {
     "id": "MAP-G06",
