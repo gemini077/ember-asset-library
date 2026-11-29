@@ -310,5 +310,9 @@
   "assets/scenes/yunyuan-G03-01-upper-pit-ground.png": {
     "filename": "0e3cbf7b0919e368906fc9719ea324bf5d7a3460.webp",
     "source_sha": "0e3cbf7b0919e368906fc9719ea324bf5d7a3460"
+  },
+  "assets/scenes/yunyuan-G03-02-sky-lord-scale.png": {
+    "filename": "c760303aa26e813d0c7c04567ba6b1cfe275c4c6.webp",
+    "source_sha": "c760303aa26e813d0c7c04567ba6b1cfe275c4c6"
   }
 }

@@ -59,7 +59,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/D2",
     "blocked": false,
-    "review_note": "D2旧正式板保留造型与状态验收，原板人体约2.6倍的比例已废止。以1.75米正常成年人为标尺，穹主从坑底岩座接地点至冠顶的初始设计目标约16米（试验范围14–18米，约8–10个成人身高）；冠顶的实际世界标高必须高过资源坑周围完整成熟古树树冠最高处，树根所在岸面高差也计入对比。如果真实古树更高，以超越树冠为准重新校准穹主高度，不缩小树木或人物。具体米数待真人及完整树冠同框验证，不是测绘值。 后续正式场景以通过的G03-02实景尺度证据为准。",
+    "review_note": "D2历史定妆板保留造型，不继承历史人体比例；G03-02 V5已通过树冠级巨物视觉与近战校验。14–18米为试验设计值，未实测，后续继承G03-02实际视觉体量。",
     "path": "assets/scenes/yunyuan-D2-sky-lord.png",
     "url": "https://drive.google.com/file/d/118wi7q-Arz381BcbPNbjyJLtt8EqA2JG/view",
     "width": 2560,
@@ -76,15 +76,16 @@
       "preferred_height_m": 16,
       "historical_board_height_to_human_ratio_approx": 2.6,
       "verification_asset": "G03-02",
-      "status": "旧设定板仅造型通过，旧比例废止；新体量待真人与树冠同框验证",
-      "hard_constraint": "冠顶实际标高高过同区域完整成熟古树树冠；含岸面高差，不缩小树或人"
+      "status": "G03-02 V5视觉体量通过；具体米数及世界标高未测量",
+      "hard_constraint": "冠顶实际标高高过同区域完整成熟古树树冠；含岸面高差，不缩小树或人",
+      "visual_evidence_asset": "G03-02"
     },
     "prompt_revision": {
       "version": 2,
       "updated_at": "2026-11-29T11:03:21Z",
       "summary": "历史板仅锁造型；后续重制比例采用树冠级巨物尺度，实景由G03-02验证。"
     },
-    "approval_scope": "造型、材质、沉睡/觉醒姿态通过；旧板比例不再有效，新体量由G03-02确认。"
+    "approval_scope": "D2原板仅造型、材质、沉睡/觉醒姿态通过；旧板比例废止，巨物视觉体量以G03-02 V5为准。"
   },
   {
     "id": "MAP-D3",
@@ -1344,7 +1345,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G03",
     "blocked": true,
-    "review_note": "G03-01地面母图已通过；G03-02巨物尺度重新校验，G03总验收仍锁定。"
+    "review_note": "G03-01地面与G03-02穹主V5视觉尺度已通过；G03-03石卫同框及绕行仍待验收，G03总门槛未通过。"
   },
   {
     "id": "MAP-G04",
