@@ -306,5 +306,9 @@
   "assets/scenes/yunyuan-C6-upper-river-depth.png": {
     "filename": "b7686d2ccf11be541c98865c71e63da4c4f825ee.webp",
     "source_sha": "b7686d2ccf11be541c98865c71e63da4c4f825ee"
+  },
+  "assets/scenes/yunyuan-G03-01-upper-pit-ground.png": {
+    "filename": "0e3cbf7b0919e368906fc9719ea324bf5d7a3460.webp",
+    "source_sha": "0e3cbf7b0919e368906fc9719ea324bf5d7a3460"
   }
 }

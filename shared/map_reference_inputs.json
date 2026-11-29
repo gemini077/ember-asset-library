@@ -1314,7 +1314,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
     "blocked": true,
-    "review_note": "C6上半云河正式图已通过；G03-01空场地面可制作，随后分别验证穹主及石卫真人攻击高度，G03总验收仍待确认。"
+    "review_note": "G03-01 V2地面母图通过；G03-02与G03-03前置已具备，G03总验收仍待真人测试。"
   },
   {
     "id": "MAP-G04",
