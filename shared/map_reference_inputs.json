@@ -563,7 +563,7 @@
   {
     "id": "MAP-B5",
     "label": "B5",
-    "status": "待制作",
+    "status": "已通过",
     "name": "下半云鲸池·未刷新空池状态",
     "production_order": 15,
     "dependency": "B4通过后，仅移除云鲸，机位和所有地貌不变。",
@@ -576,12 +576,26 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B5",
     "blocked": false,
-    "review_note": "B4已通过，B5仅移除整头云鲸及其投影，保持同一机位、河道和全部地形。"
+    "review_note": "B5正式图通过：与B4同一高位构图，云鲸与对应投影移除，石质池底、树影、双入口、外围环带、连续云河及地标视觉连续；非目标区域为视觉一致验收，非逐像素锁定。1672×941非生成式适配2560×1440。",
+    "approved": true,
+    "hasOriginal": true,
+    "path": "assets/scenes/yunyuan-B5-whale-pool-empty.png",
+    "url": "https://drive.google.com/file/d/1XGoRRTg8dhf5vZmxDfkhnwKdkmnc2rK5/view?usp=drivesdk",
+    "width": 2560,
+    "height": 1440,
+    "output_image": {
+      "path": "assets/scenes/yunyuan-B5-whale-pool-empty.png",
+      "url": "https://drive.google.com/file/d/1XGoRRTg8dhf5vZmxDfkhnwKdkmnc2rK5/view?usp=drivesdk",
+      "width": 2560,
+      "height": 1440,
+      "status": "已通过",
+      "sha256": "1a28f8af9f76a42a426faa6331c1f1dedc32b9ee32305b04c61b2f161f16e249"
+    }
   },
   {
     "id": "MAP-C6",
     "label": "C6",
-    "status": "待制作／按依赖验收",
+    "status": "待制作",
     "name": "上半云河·真人35mm向穹主的纵深镜头",
     "production_order": 16,
     "dependency": "C1/C2及上半河口边界确认后，先锁上半云河真人纵深。",
@@ -606,7 +620,8 @@
     ],
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C6",
-    "blocked": true
+    "blocked": false,
+    "review_note": "C1/C2与B1已通过，G05中央石庭双河口局部验收已通过，G01材质尺度已通过；C6仅拍上半云河向穹主的35mm真人纵深，不沿用下半鲸池地貌。"
   },
   {
     "id": "MAP-C5",

@@ -298,5 +298,9 @@
   "assets/scenes/yunyuan-B4-whale-pool-active.png": {
     "filename": "5e02a03efce832209ba3a67136d608784a70d8f5.webp",
     "source_sha": "5e02a03efce832209ba3a67136d608784a70d8f5"
+  },
+  "assets/scenes/yunyuan-B5-whale-pool-empty.png": {
+    "filename": "e6c4bb21c440a8155ca02dbb1f51fa0c4ddf73e7.webp",
+    "source_sha": "e6c4bb21c440a8155ca02dbb1f51fa0c4ddf73e7"
   }
 }
