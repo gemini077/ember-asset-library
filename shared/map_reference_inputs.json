@@ -1044,7 +1044,7 @@
   {
     "id": "MAP-C9",
     "label": "C9",
-    "status": "待制作",
+    "status": "已通过",
     "name": "蓝方基地·真人水晶台冲塔机位",
     "production_order": 24,
     "dependency": "C8确认同文明工艺后制作独立蓝方地面，不镜像。",
@@ -1078,12 +1078,13 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/C9",
     "blocked": false,
-    "review_note": "V7未通过：蓝方独立地貌、冰蓝矿晶、实景同源塔形及左右局部侧路成立；上环右侧几乎与中环相接，无清楚独立承重连接；仅两段核心主阶可清楚辨认，第三个水平平台未证实。V8仅针对核心装置和三级平台修正，保持开阔广场、左弯道、右缓坡和既定独立塔。六张正式参考保持；若使用本轮候选作为临时编辑底图，只改核心及阶台，不将失败候选归档为正式母图。",
+    "review_note": "C9 V8局部实景通过：蓝方开阔广场、左侧绕墙弯道、右侧独立石坡、偏左独立鸣霄磬与中央冰蓝核心成立；三段石阶与三级平台可辨，三道较平缓的独立铜环与上环可见落地承重肋成立。最高层背面完整攻击环带、背侧承托及左右边路远端身份和接点待后续补图或高位核验；7–8米塔高和3米净宽为设计目标非实测。1672×941非生成式适配2560×1440。",
     "prompt_revision": {
       "version": 8,
       "updated_at": "2026-11-29T18:17:08Z",
       "summary": "V7局部地貌成立，V8只修三道环分层净空及上环独立可见支点、三段阶梯与三个水平平台；保留蓝方独立布局。"
-    }
+    },
+    "approval_scope": "局部地面、独立蓝方布局、三级台及可见三环承托、鸣霄磬视觉体量；画外接口、背侧承托与顶层净地待核"
   },
   {
     "id": "MAP-B10",
@@ -1095,7 +1096,7 @@
     "reference_order": [
       {
         "ref": "新C9",
-        "usage": "仅使用最终验收通过的蓝方独立实景；锁真实塔位、平台、实际侧路和晶体，V6换色候选不可用。"
+        "usage": "必须：正式蓝方地面实景，锁开阔广场、左弯道、右宽坡、三段阶梯、三级实台、偏左鸣霄磬、较平缓的三铜环及可见长承重肋；不复制红方布局。"
       },
       {
         "ref": "R01",
@@ -1120,11 +1121,11 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B10",
     "blocked": true,
-    "review_note": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。",
+    "review_note": "继承C9正式蓝方实际地标、三段主阶及平缓环架；取消旧倾角冲突，55°高位核验顶层净地及三路实际接口。",
     "prompt_revision": {
-      "version": 8,
-      "updated_at": "2026-11-29T18:17:08Z",
-      "summary": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。"
+      "version": 9,
+      "updated_at": "2026-11-29T18:36:18Z",
+      "summary": "继承C9正式蓝方实际地标、三段主阶及平缓环架；取消旧倾角冲突，55°高位核验顶层净地及三路实际接口。"
     }
   },
   {
@@ -1166,7 +1167,7 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/B11",
     "blocked": true,
-    "review_note": "基地结构关联复审：三级实台逐段计数、三环净空和独立上环承托；各方地貌、塔位及入口保持，不继承未经证实结构。",
+    "review_note": "C9通过后复审：红方仍以C8同地点地貌及原斜环工艺为准，不套蓝方平缓环架；上环背面、顶层净地及三路接口仍需本方证据，保留当前正文，待B10完成后复审。",
     "prompt_revision": {
       "version": 8,
       "updated_at": "2026-11-29T18:17:08Z",
@@ -1313,7 +1314,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C9 V7退回复审：独立蓝方地貌成立但核心三层台与上环承托未验证。总图只能继承最终通过的本方高位结构和入口证据，不以远景遮蔽或改变模型消除冲突。既有正文保留，待基地正式区域图完成再复审。",
+    "review_note": "C8/C9局部地面已通过，红蓝各自地貌与环架不互换；三路接口、顶层攻击环带、五张旧道路塔尺度与十八塔占地仍待区域证据，不提前总验收。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1495,7 +1496,7 @@
       "updated_at": "2026-11-29T17:28:47Z",
       "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
     },
-    "review_note": "C9 V7退回复审：独立蓝方地貌成立但核心三层台与上环承托未验证。总图只能继承最终通过的本方高位结构和入口证据，不以远景遮蔽或改变模型消除冲突。既有正文保留，待基地正式区域图完成再复审。",
+    "review_note": "C8/C9局部地面已通过，红蓝各自地貌与环架不互换；三路接口、顶层攻击环带、五张旧道路塔尺度与十八塔占地仍待区域证据，不提前总验收。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [

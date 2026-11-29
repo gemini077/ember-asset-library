@@ -362,5 +362,9 @@
   "assets/scenes/yunyuan-C8-red-base-ground.png": {
     "filename": "789d56ec37011e0ed666e530804692a1881048d5.webp",
     "source_sha": "789d56ec37011e0ed666e530804692a1881048d5"
+  },
+  "assets/scenes/yunyuan-C9-blue-base-ground.png": {
+    "filename": "3d5e5c869df1c6c1547cfabd2d8fe75de8bfd0e8.webp",
+    "source_sha": "3d5e5c869df1c6c1547cfabd2d8fe75de8bfd0e8"
   }
 }
