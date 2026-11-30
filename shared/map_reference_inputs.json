@@ -127,27 +127,18 @@
     "source_document_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
     "workbench_path": "studio/concept/#assets/yunyuan/D4",
     "blocked": false,
-    "review_note": "D4正式造型参考通过，五类形态独立，青灯守1、赤岩犀1、石雀5、灰狐3、苔甲野猪1。集合板人体参照不是精确比例尺：青灯守约0.73人高，石雀与灰狐也偏大。正式场景采用既定半人高青灯守、拳头大小石雀、正常狐狸和大型野猪尺度，赤岩犀不巨像化；由C7及G04野区地面验收实际尺度。原1672×941非生成式放大至2560×1440，不重绘。",
+    "review_note": "D4已归档原图仍只锁造型，旧拳头尺度不再有效；今后重制按膝高试验值，当前不要求重生集合板。",
     "path": "assets/scenes/yunyuan-D4-common-monsters.png",
     "url": "https://drive.google.com/file/d/16YS5UrAJOqBnp9oHSPQwlsipTlPTrye9/view",
     "width": 2560,
     "height": 1440,
     "approved": true,
     "hasOriginal": true,
-    "combat_scale_notes": {
-      "human_m": 1.75,
-      "lantern_height_m": 0.875,
-      "board_lantern_ratio_approx": 0.73,
-      "board_uniform_scale": false,
-      "bird": "成人拳头大小",
-      "fox": "正常成年狐狸体型",
-      "rhino": "肩高超过成人腰部，不巨像化",
-      "boar": "现实大型野猪尺度",
-      "verification_assets": [
-        "C7",
-        "G04"
-      ],
-      "instruction": "D4只锁五类资源形态及材质，不继承集合板展示比例。以1.75米正常成年英雄为尺度：青灯守含顶环及底座总高0.875米；石雀为成人拳头大小；灰狐采用现实成年狐狸体型、不是狼；赤岩犀肩高超过成人腰部但不巨像化，保留粗壮四足及短厚矿石独角；苔甲野猪为现实大型野猪尺度。仅出现本营地已登记的物种与数量，不把集合板所有野怪一起搬入；地面与进退路线适合真人战斗。"
+    "combat_scale_notes": "D4只锁五类资源形态及材质，不继承集合板展示比例。以1.75米正常成年英雄为尺度：青灯守含顶环及底座总高0.875米；石雀单只自然站立时由足底至头顶45–55厘米，头尾长60–80厘米，完全展翼宽约1–1.2米（新实战辨识设计试验值，非实测；正常成人1.75米，约膝高）。五只数量固定，保留雀形而非猛禽。；灰狐采用现实成年狐狸体型、不是狼；赤岩犀肩部实质石躯达到或略超过1.75米成年人的肩部高度，肩高暂以约1.45–1.6米作制作标尺（原地图定性设定的工作换算，非实测），背部矿晶尖不计肩高；整体粗壮、低头、四足负重，不放大成穹主级巨物；苔甲野猪为现实大型野猪尺度。仅出现本营地已登记的物种与数量，不把集合板所有野怪一起搬入；地面与进退路线适合真人战斗。",
+    "prompt_revision": {
+      "version": 1,
+      "updated_at": "2026-11-30T01:10:59Z",
+      "summary": "D4已归档原图仍只锁造型，旧拳头尺度不再有效；今后重制按膝高试验值，当前不要求重生集合板。"
     }
   },
   {
@@ -1323,11 +1314,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A1",
     "blocked": true,
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T17:28:47Z",
-      "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
+      "version": 6,
+      "updated_at": "2026-11-30T01:10:59Z",
+      "summary": "关联复审：废止石雀拳头尺度，采用G04最终验收后的膝高试验尺度及六组营地实景；总图仍锁定。"
     },
-    "review_note": "六组小营地设计定位已登记R18；全图需等待对应地面证据、区域高位、G05接口及防御塔专项、G06尺度冻结。不能用提案图代替验收。",
+    "review_note": "关联复审：废止石雀拳头尺度，采用G04最终验收后的膝高试验尺度及六组营地实景；总图仍锁定。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1505,11 +1496,11 @@
     "workbench_path": "studio/concept/#assets/yunyuan/A2",
     "blocked": true,
     "prompt_revision": {
-      "version": 5,
-      "updated_at": "2026-11-29T17:28:47Z",
-      "summary": "补强正式实景塔参考优先级；同方地面图锁实体及已验收尺度，R11补细节；禁止复制旧道路尺寸或异地布局。"
+      "version": 6,
+      "updated_at": "2026-11-30T01:10:59Z",
+      "summary": "关联复审：废止石雀拳头尺度，采用G04最终验收后的膝高试验尺度及六组营地实景；总图仍锁定。"
     },
-    "review_note": "六组小营地设计定位已登记R18；全图需等待对应地面证据、区域高位、G05接口及防御塔专项、G06尺度冻结。不能用提案图代替验收。",
+    "review_note": "关联复审：废止石雀拳头尺度，采用G04最终验收后的膝高试验尺度及六组营地实景；总图仍锁定。",
     "approved": false,
     "hasOriginal": false,
     "release_requires": [
@@ -1585,7 +1576,7 @@
     "status": "待确认",
     "workbench_path": "studio/concept/#assets/yunyuan/G01",
     "blocked": true,
-    "review_note": "六组小营地位置提案已登记，G04-07至12待地面验收；G04-04/05/06改为对应小营地实际完成后自动放行。B9保留已通过局部，蓝上灰狐支口纳入G04验收，必要时局部扩展。G04总门槛不提前通过。"
+    "review_note": "G04-07 V1退回：原拳头尺寸在地面实景中辨识不足。G04-07/09 V2试验膝高45–55厘米，G04-04/05高位复审，六组位置不变；先验收蓝方，再确认同类红方尺度。"
   },
   {
     "id": "MAP-G05",
