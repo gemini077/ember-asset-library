@@ -386,8 +386,8 @@
         "depends": [],
         "dimension_basis": "09成图校验通过：房间宽深比约1.18:1，椅后开放区约69%。7×6米及4.2米为采用的设计尺度，非实测；实际生成图仅锁定相对几何。",
         "proposed_clear_room_m": [
-          7.0,
-          6.0
+          7,
+          6
         ],
         "proposed_player_desk_m": [
           6.8,
@@ -3075,6 +3075,27 @@
     ],
     "scenes": [
       {
+        "id": "CB-01",
+        "layer": "cos",
+        "title": "新天穹·山巅古战坛｜锁定母图 2K（EP01 1-2 COS层主力场景）",
+        "episodes": [
+          1
+        ],
+        "occurrences": [
+          "1-2"
+        ],
+        "status": "已通过",
+        "blocked": false,
+        "current_image": {
+          "path": "assets/scenes/CB-01-shandian-guzhantan-2k.png",
+          "url": "",
+          "width": 2816,
+          "height": 1584,
+          "status": "已通过 · LibTV i-sSIJmZG2tY（2026-12-02 锁定）"
+        },
+        "master_prompt": "MJ v8.2 图3 live-action IMAX 200m 山巅古战坛底板（i-rwlzPvT5Z7）+ Seedream 5.5 2K 局部精修定稿（LibTV i-sSIJmZG2tY）：抹平前中景深青湿石可通行战台，保留极浅薄水膜、与石面齐平古铜石环阵眼、右后方悬浮云端青瓦中式宫阙及远端25米主核方碑；完整 Prompt 归档于本地合规留痕证据包。"
+      },
+      {
         "id": "SC-A3DEA9B47",
         "layer": "real",
         "title": "ZG 基地公共大堂｜空景",
@@ -4601,8 +4622,8 @@
           "depends": [],
           "dimension_basis": "09成图校验通过：房间宽深比约1.18:1，椅后开放区约69%。7×6米及4.2米为采用的设计尺度，非实测；实际生成图仅锁定相对几何。",
           "proposed_clear_room_m": [
-            7.0,
-            6.0
+            7,
+            6
           ],
           "proposed_player_desk_m": [
             6.8,
@@ -5488,7 +5509,7 @@
           }
         ],
         "states": [],
-        "status": "按细节先行执行包制作／前置待验收",
+        "status": "历史归档（旧三路 MOBA 云垣方案；EP01 起已切换 CB-01 山巅古战坛）",
         "blocked": true,
         "source": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
         "master_prompt_source_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
@@ -5824,7 +5845,7 @@
             }
           }
         ],
-        "status": "按细节先行执行包制作／前置待验收",
+        "status": "历史归档（旧三路 MOBA 云垣方案；EP01 起已切换 CB-01 山巅古战坛）",
         "blocked": true,
         "source": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",
         "master_prompt_source_url": "https://docs.google.com/document/d/1zFf-eXTQ7vUKqB4jIp35KTtxlPd48FJuaL3E0jCddLw/edit",

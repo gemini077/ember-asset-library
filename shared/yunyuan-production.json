@@ -2309,9 +2309,9 @@
             ],
             "base_width_m": [
               4.2,
-              5.0
+              5
             ],
-            "preferred_height_m": 4.0,
+            "preferred_height_m": 4,
             "preferred_width_m": 4.8,
             "board_height_m_approx": 4.8,
             "board_width_m_approx": 5.8,
@@ -4136,7 +4136,7 @@
       "boar_trial": {
         "shoulder_height_m": [
           0.8,
-          1.0
+          1
         ],
         "head_body_length_m": [
           1.5,
@@ -4498,5 +4498,6 @@
         "max_correction_rounds": 2
       }
     }
-  }
+  },
+  "archive_status": "历史归档（旧三路 MOBA 云垣方案；EP01 起已切换《新天穹》5v5 抢 13 盘高机动战术竞技 + CB-01 山巅古战坛，保留历史资产仅作追溯）"
 }

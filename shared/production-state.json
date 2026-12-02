@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-12-02",
   "approval_note": "原已通过的10张人物设定板均已完成四格转换，原身份与造型审批有效；独立身份肖像保持不变。未制作的不同场次造型仍待制作。右上侧脸沿用原图角度，新制资产按四格规范。",
   "approved": {
     "P-009": {
@@ -1103,72 +1103,103 @@
     "cos": 2,
     "identity_board": 1,
     "portrait_references": 8,
-    "scene_materials": 2,
+    "scene_materials": 4,
     "scene_total": 6,
     "props_available": 6,
     "props_total": 10,
     "segments": [
       {
-        "id": "01",
-        "title": "大堂正脸与双脸交错",
-        "seconds": 6,
-        "needed": "顾行舟（Crown）｜耳机赞助广告视频、大堂宣传屏｜广告与角标贴片"
+        "id": "EP01-01",
+        "title": "1-1 S01 大堂快步穿过｜她没有抬头",
+        "seconds": 5,
+        "needed": "PIC-49E44498 广告屏后期贴片、开场 OS 后期/SeedAudio"
       },
       {
-        "id": "02",
-        "title": "进门、入座、戴耳机",
-        "seconds": 8,
-        "needed": "ZG 一队｜队徽、降噪耳机"
-      },
-      {
-        "id": "03",
-        "title": "绮罗与伊格尼对线",
-        "seconds": 12,
-        "needed": "天穹中路｜实机底图（B1）、天穹中路｜真人空景（C1/C2）、绮罗 × 伊格尼｜双人起始静帧"
-      },
-      {
-        "id": "04",
-        "title": "击杀归在 Crown 名下",
-        "seconds": 12,
-        "needed": "ZG 一队｜队徽、天穹中路｜实机底图（B1）、训练室第三席｜HUD 贴片（击杀与全体聊天）"
-      },
-      {
-        "id": "05",
-        "title": "胜利后退号",
-        "seconds": 9,
-        "needed": "ZG 基地一队训练室｜空景（中席椅后机位）、ZG 一队｜队徽、降噪耳机、训练室第三席｜HUD 贴片（胜利）"
-      },
-      {
-        "id": "06",
-        "title": "开口要一场比赛",
+        "id": "EP01-02",
+        "title": "1-1 S02–S03 推门入第三席｜插个人键鼠戴旧耳机",
         "seconds": 10,
-        "needed": "ZG 基地教练办公室｜空景（日间空景及桌轴同侧画框）、ZG 一队｜队徽、ZG 一队｜队员合照"
+        "needed": "个人键鼠 P01-07/08（已有）、旧耳机连戏 EP02、00:08 名片后期"
       },
       {
-        "id": "07",
-        "title": "只让她当陪练",
-        "seconds": 13,
-        "needed": "ZG 基地教练办公室｜空景（同轴反应画框）"
-      },
-      {
-        "id": "08",
-        "title": "违约金压住去路",
-        "seconds": 19,
-        "needed": "ZG 基地教练办公室｜空景（桌边近景）"
-      },
-      {
-        "id": "09",
-        "title": "三通电话逐一碰壁",
-        "seconds": 15,
-        "needed": "ZG 青训宿舍楼梯间｜空景（坐姿机位）"
-      },
-      {
-        "id": "10",
-        "title": "黑屏后收到沈清邀请",
+        "id": "EP01-03",
+        "title": "1-2 S04–S05 山巅古战坛｜赛点 1v1 残局起势",
         "seconds": 8,
-        "needed": "ZG 青训宿舍楼梯间｜空景、楼梯间手机｜黑屏与好友申请贴片"
+        "needed": "CB-01 + C-018 + C-069（100%齐全）、ZG实时语音"
+      },
+      {
+        "id": "EP01-04",
+        "title": "1-2 S06–S07 不退反进｜银弦贴水破空",
+        "seconds": 8,
+        "needed": "CB-01 + C-018（齐全）"
+      },
+      {
+        "id": "EP01-05",
+        "title": "1-2 S08–S09 银弦绞腕｜伊格尼碎成火星",
+        "seconds": 9,
+        "needed": "CB-01 + C-018 + C-069（齐全）、谭屹语音"
+      },
+      {
+        "id": "EP01-06",
+        "title": "1-3 S10 屏幕击杀署名与公屏误认",
+        "seconds": 4,
+        "needed": "05 第三席屏幕近景（已有）+ HUD 后期精排"
+      },
+      {
+        "id": "EP01-07",
+        "title": "1-3 S11 贺之扬一瞥｜陆川不抬头评价",
+        "seconds": 5,
+        "needed": "01/04 机位与五人私服板（已有）"
+      },
+      {
+        "id": "EP01-08",
+        "title": "1-3 S12A 13:11 · 胜利结算定格",
+        "seconds": 4,
+        "needed": "05 屏幕近景（已有）+ 13:11 胜利后期合成"
+      },
+      {
+        "id": "EP01-09",
+        "title": "1-3 S12B 一键载入 Crown 键位预设｜退号收个人外设",
+        "seconds": 7,
+        "needed": "个人键鼠 P01-06/07/08（已有）、桌面留旧耳机、预设UI后期"
+      },
+      {
+        "id": "EP01-10",
+        "title": "1-3 S13 秦岳椅后记板｜温以宁开口找他",
+        "seconds": 8,
+        "needed": "P01-02 写字板 + 训练室 01/06 + RB-X-3866297EF（已有）"
+      },
+      {
+        "id": "EP01-11",
+        "title": "1-4 S14–S16 教练办公室摊牌｜赞助商签的是他的脸",
+        "seconds": 17,
+        "needed": "SC-AE8FB112D 教练办公室空景待补"
+      },
+      {
+        "id": "EP01-12",
+        "title": "1-4 S17 违约金封锁线｜明天继续顶上",
+        "seconds": 9,
+        "needed": "SC-AE8FB112D 待补 + P01-03 合同（已有）"
+      },
+      {
+        "id": "EP01-13",
+        "title": "1-4 S18–S19 市价加班费反击｜摔门而出",
+        "seconds": 18,
+        "needed": "SC-AE8FB112D 待补 + P-009/RB-P-009/RB-X-3866297EF（已有）"
+      },
+      {
+        "id": "EP01-14",
+        "title": "1-5 S20–S22 日内楼梯间｜三通渐短电话碰壁",
+        "seconds": 19,
+        "needed": "SC-3B4F77618 宿舍楼梯间空景待补 + 通话计时后期"
+      },
+      {
+        "id": "EP01-15",
+        "title": "1-5 S23–S26 黑屏映眼｜掌上天穹「长明#0613」与按下同意",
+        "seconds": 25,
+        "needed": "SC-3B4F77618 待补 + 【掌上天穹】推送 UI 后期精排"
       }
-    ]
+    ],
+    "workflow_note": "已切换《新天穹》抢13盘制 + CB-01 山巅古战坛；视频主力 MAGI-2（Seedance 2.5 仅兜底），音频方案依 Drive ai-filmmaking-v0.5.1 走 SeedAudio 1.5 全能配音与三轨分离（candidate 待实测）。"
   },
   "manifest": {
     "episodes": 60,
@@ -1186,7 +1217,7 @@
     "volume_url": "https://docs.google.com/document/d/17veJzu3Mye3SonPVJ__laYbBvxGjG_1RlPo_10Bj-rQ/edit",
     "outline_revision": "AHj4eMSqhPeJJGdX4cYyANyHqwP-5l-EdZ16n62LfCYd6jLaL-Os36sljgh_K6IqRUhrNryjPg7tyc7jtF9RlZ7Z1kr15CG1vcEI94QBzjk",
     "volume_revision": "AHj4eMTlPYthPuNq6q9XCQBPMXqh732WTt4u-j12oyhNWhXAJkvkUSh5tR8GWsVIv71shfA9en-cIREB3GGULMezPhMqLQuAHq2MVu4lWm0",
-    "note": "新版60集大纲已定，第一卷EP01–15 v10终审版、第二卷EP16–30 v4终版正文已同步（共30集88场）。EP31–60新版正文待替换；既有分镜、BP、分集资产拆解仍基于旧版，待逐集复核。已通过美术资产保持不变。",
+    "note": "EP01 已按《新天穹》（5v5 实时高机动战术竞技 · 抢 13 盘制 · 每小盘一命制）+ 锁定母图 CB-01（2816×1584）+ ai-filmmaking v0.5.1（MAGI-2 主力视频 + SeedAudio 1.5 后配音/三轨分离）完成导演执行稿 v2.1 更新；其余集待试点验证后推进。",
     "episodes": {
       "EP01": {
         "outline_title": "陪练",
