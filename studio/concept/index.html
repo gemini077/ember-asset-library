@@ -69,7 +69,7 @@ const api=async p=>{const r=await fetch(new URL(p,root),{cache:"no-cache"});if(!
 let index,hw,thumbs,mapPlan,ep,assets=[],segments=[],seq=0,loadingEpisode=false;const drafts=new Map();
 const state={page:"home",episode:"EP01",category:"全部",assetMode:"images",q:"",segment:"01",preview:"",editor:"director"};
 const navs=[["home","项目"],["script","剧本"],["assets","资产"],["production","制作"],["delivery","交付"]];
-function thumb(p){const x=thumbs?.[p];return x?uri("studio/thumbs/"+x.filename):uri(p)}
+function thumb(p){return uri(p)}
 function status(a){return typeof a?.status==="string"?a.status:"状态未登记"}
 function blocked(a){return !!a?.blocked||a?.id===hw?.scene_id&&hw.master_pending||/旧版参考|待新版母图/.test(status(a))}
 function ready(a){return !blocked(a)&&/已通过|已有成图/.test(status(a))}

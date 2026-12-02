@@ -16,7 +16,7 @@ function studioRefMedia(r,assets,href,preview){
  const same=source&&assets.find(a=>a.path&&a.source&&(a.source.split("?")[0]===String(source).split("?")[0]||(driveId(source)&&driveId(source)===driveId(a.source))));
  const path=direct||same?.path||"";
  const id=driveId(source);
- return {preview:path?preview(path):id?"https://drive.google.com/thumbnail?id="+id+"&sz=w720":"",source:href(source||path),original:href(path||source)};
+ return {preview:path?preview(path):id?"https://drive.google.com/thumbnail?id="+id+"&sz=w1600":"",source:href(source||path),original:href(path||source)};
 }
 function studioReferencePanel(refs,assets,escape,href,preview,prefix="图"){
  const list=Array.isArray(refs)?refs:[];
