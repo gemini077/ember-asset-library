@@ -1112,7 +1112,7 @@
         "id": "EP01-01",
         "title": "1-1 S01 大堂快步穿过｜她没有抬头",
         "seconds": 5,
-        "needed": "PIC-49E44498 广告屏后期贴片、开场 OS 后期/SeedAudio"
+        "needed": "PIC-49E44498 广告屏后期贴片；先验 MAGI-2 原生 OS（不行再用 SeedAudio 1.5）"
       },
       {
         "id": "EP01-02",
@@ -1199,7 +1199,7 @@
         "needed": "SC-3B4F77618 待补 + 【掌上天穹】推送 UI 后期精排"
       }
     ],
-    "workflow_note": "已切换《新天穹》抢13盘制 + CB-01 山巅古战坛；视频主力 MAGI-2（Seedance 2.5 仅兜底），音频方案依 Drive ai-filmmaking-v0.5.1 走 SeedAudio 1.5 全能配音与三轨分离（candidate 待实测）。"
+    "workflow_note": "已切换《新天穹》抢13盘制 + CB-01 山巅古战坛；视频与音频先用 MAGI-2 原生生成并实听验收（Seedance 2.5 仅多次抽卡失败后兜底）；仅当某条原生音频不行时再按需启用 SeedAudio 1.5 补救（非每条必用，candidate 待实测）。"
   },
   "manifest": {
     "episodes": 60,
@@ -1217,7 +1217,7 @@
     "volume_url": "https://docs.google.com/document/d/17veJzu3Mye3SonPVJ__laYbBvxGjG_1RlPo_10Bj-rQ/edit",
     "outline_revision": "AHj4eMSqhPeJJGdX4cYyANyHqwP-5l-EdZ16n62LfCYd6jLaL-Os36sljgh_K6IqRUhrNryjPg7tyc7jtF9RlZ7Z1kr15CG1vcEI94QBzjk",
     "volume_revision": "AHj4eMTlPYthPuNq6q9XCQBPMXqh732WTt4u-j12oyhNWhXAJkvkUSh5tR8GWsVIv71shfA9en-cIREB3GGULMezPhMqLQuAHq2MVu4lWm0",
-    "note": "EP01 已按《新天穹》（5v5 实时高机动战术竞技 · 抢 13 盘制 · 每小盘一命制）+ 锁定母图 CB-01（2816×1584）+ ai-filmmaking v0.5.1（MAGI-2 主力视频 + SeedAudio 1.5 后配音/三轨分离）完成导演执行稿 v2.1 更新；其余集待试点验证后推进。",
+    "note": "EP01 已按《新天穹》（5v5 实时高机动战术竞技 · 抢 13 盘制 · 每小盘一命制）+ 锁定母图 CB-01（2816×1584）+ ai-filmmaking v0.5.1（MAGI-2 主力原生音画优先，仅原生音频不行时按需启用 SeedAudio 1.5 补救）完成导演执行稿 v2.1 更新；其余集待试点验证后推进。",
     "episodes": {
       "EP01": {
         "outline_title": "陪练",
